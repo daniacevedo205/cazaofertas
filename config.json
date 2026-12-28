@@ -153,7 +153,13 @@
     {
       "nombre": "Promociones Aéreas",
       "tipo": "rss",
-      "url": "https://promociones-aereas.com.ar/feed/"
+      "url": "https://promociones-aereas.com.ar/feed/",
+      "tipo_por_link": {
+        "-rt-p": "vuelo",
+        "-pa-p": "paquete",
+        "-ho-p": "hotel",
+        "-av-p": "asistencia"
+      }
     },
     {
       "nombre": "Fly4free",
@@ -250,7 +256,8 @@
           "zona": "Europa",
           "url": "https://www.turismocity.com.ar/vuelos-baratos-a-MAD-madrid?from=COR"
         }
-      ]
+      ],
+      "activa": false
     },
     {
       "nombre": "ATI Viajes",

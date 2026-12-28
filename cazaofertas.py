@@ -132,8 +132,13 @@ def fuente_rss(f, cfg):
             descartados += 1
             continue
         if titulo and link:
+            datos = interpretar(titulo, desc, cfg)
+            # Algunos blogs marcan el tipo en el link: "...-rt-p.html" es vuelo.
+            for marca, tipo in f.get("tipo_por_link", {}).items():
+                if marca in link:
+                    datos["tipo"] = tipo
             ofertas.append(dict(id=it.findtext("guid") or link, titulo=titulo, link=link,
-                                fuente=f["nombre"], **interpretar(titulo, desc, cfg)))
+                                fuente=f["nombre"], **datos))
     if not ofertas and not descartados:
         raise RuntimeError("el feed respondió pero vino vacío")
     return ofertas
