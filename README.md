@@ -41,11 +41,13 @@ Con cualquiera de estas tres:
 - Está 40% o más debajo de lo habitual para esa ruta, una vez que juntó 5 precios.
 - El título menciona un error de tarifa.
 
+Los alojamientos avisan si la noche para dos cuesta menos que tu tope (`alojamiento` en `config.json`) o si anuncian 40% o más de descuento.
+
 No repite la misma ruta durante 5 días, salvo que baje de precio. Si una fuente falla 6 veces seguidas, también avisa.
 
 ## Precios vigilados desde Córdoba
 
-La fuente `paginas` mira cada 2 horas el precio "desde" de páginas fijas de ATI Viajes. Turismocity quedó desactivada porque rechaza al bot (403). El primer precio que ve es el punto de partida; después avisa cuando baja más de 5% y está dentro de tu tope. Los lunes a las 9 manda un resumen con lo más barato.
+La fuente `paginas` mira cada 2 horas el precio "desde" de páginas fijas de ATI Viajes. Turismocity y Despegar quedaron desactivadas porque rechazan al bot (403). El primer precio que ve es el punto de partida; después avisa cuando baja más de 5% y está dentro de tu tope. Los lunes a las 9 manda un resumen con lo más barato.
 
 ## Agregar un blog
 

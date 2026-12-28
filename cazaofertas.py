@@ -24,6 +24,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -88,6 +89,19 @@ def buscar_zona(texto, cfg):
     return None, None
 
 
+def interpretar_hotel(titulo, descripcion):
+    """Precio por noche para dos, si es all inclusive y el mayor descuento anunciado."""
+    t = normalizar(titulo + " " + descripcion)
+    noche = None
+    if re.search(r"\b(?:por|x|la) noche\b", t):
+        noche = extraer_precio(titulo) or extraer_precio(descripcion)
+        if noche and re.search(r"\bpor persona\b", t):
+            noche *= 2
+    pct = [int(x) for x in re.findall(r"(\d{2}) ?% ?(?:off|de descuento|dto|menos)", t)]
+    return dict(precio=noche, descuento=max(pct, default=0),
+                all_inclusive=bool(re.search(r"\ball inclusive\b|\btodo incluido\b", t)))
+
+
 def interpretar(titulo, descripcion, cfg):
     t = normalizar(titulo)
     # El título manda; la descripción completa lo que falte.
@@ -121,6 +135,12 @@ def fuente_rss(f, cfg):
     raiz = ET.fromstring(bajar(f["url"]))
     ofertas, descartados = [], 0
     for it in raiz.iter("item"):
+        try:  # las promos viejas suelen estar vencidas
+            if time.time() - parsedate_to_datetime(it.findtext("pubDate")).timestamp() > 3 * DIA:
+                descartados += 1
+                continue
+        except (TypeError, ValueError):
+            pass
         titulo = html.unescape(it.findtext("title") or "").strip()
         link = (it.findtext("link") or "").strip()
         desc = html.unescape(re.sub(r"<[^>]+>", " ", it.findtext("description") or ""))
@@ -137,6 +157,8 @@ def fuente_rss(f, cfg):
             for marca, tipo in f.get("tipo_por_link", {}).items():
                 if marca in link:
                     datos["tipo"] = tipo
+            if datos["tipo"] == "hotel":
+                datos.update(interpretar_hotel(titulo, desc))
             ofertas.append(dict(id=it.findtext("guid") or link, titulo=titulo, link=link,
                                 fuente=f["nombre"], **datos))
     if not ofertas and not descartados:
@@ -249,8 +271,11 @@ def fuente_telegram(f, cfg):
             continue
         texto = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<br ?/?>", "\n", m.group(1))))
         titulo = " ".join(texto.split())[:160]
+        datos = interpretar(titulo, texto, cfg)
+        if datos["tipo"] == "hotel":
+            datos.update(interpretar_hotel(titulo, texto))
         ofertas.append(dict(id=f"tg:{id_post}", titulo=titulo, link=f"https://t.me/{id_post}",
-                            fuente=f["nombre"], **interpretar(titulo, texto, cfg)))
+                            fuente=f["nombre"], **datos))
     if 'data-post="' not in cruda:
         raise RuntimeError("el canal no muestra mensajes")
     return ofertas
@@ -271,6 +296,15 @@ def evaluar(o, historial, cfg):
     for p in cfg["palabras_error_tarifa"]:
         if contiene(t, p):
             return f"posible error de tarifa («{p}»)", ""
+    if o["tipo"] == "hotel":
+        tope = cfg["alojamiento"]["all_inclusive" if o.get("all_inclusive") else "posada"]
+        if not o["zona"] or not (cfg.get("avisar_imperdibles") and telegram_listo()):
+            return None, "hotel sin destino conocido o sin Telegram"
+        if o["precio"] and o["precio"] <= tope:
+            return f"imperdible: debajo de tu tope de USD {tope} la noche", ""
+        if o.get("descuento", 0) >= cfg["alojamiento"]["descuento_minimo_pct"]:
+            return f"imperdible: anuncia {o['descuento']}% de descuento", ""
+        return None, f"hotel: supera USD {tope} la noche o el descuento es bajo ({o.get('descuento', 0)}%)"
     if o["precio"] is None:
         return None, "sin precio en USD"
     if o["tipo"] not in ("vuelo", "paquete"):
@@ -369,9 +403,11 @@ def avisar(titulo, texto, silencioso=False):
 def mensaje(o, motivo):
     precio = "ver nota" if o["precio"] is None else \
         f"USD {o['precio']} por persona (USD {o['precio'] * 2} los dos)"
+    if o["tipo"] == "hotel" and o["precio"]:
+        precio = f"USD {o['precio']} por noche los dos"
     emoji = "⭐ IMPERDIBLE" if motivo.startswith("imperdible") else "🚨 IRRECHAZABLE"
     return (f"{emoji}\n<b>{html.escape(o['titulo'])}</b>\n\n"
-            f"💵 {precio}\n🛫 Sale de: {o['origen']}\n"
+            f"💵 {precio}\n" + ("" if o["tipo"] == "hotel" else f"🛫 Sale de: {o['origen']}\n")
             + (f"✈️ {html.escape(o['detalle'])}\n" if o.get("detalle") else "") +
             f"✅ {html.escape(motivo)}\n📰 {html.escape(o['fuente'])}\n\n"
             f"{html.escape(o['link'])}")
@@ -393,6 +429,12 @@ def resumen_semanal(e, ahora):
                 lineas.append(f"\n<b>{titulo} desde {origen}</b>")
                 lineas += [f'USD {p} · <a href="{html.escape(u)}">{html.escape(l.title())}</a>'
                            for p, l, u in filas]
+    filas = sorted((v["precio"], k.split("|")[1], v["link"]) for k, v in e["ultimos"].items()
+                   if k.startswith("hotel|"))[:6]
+    if filas:
+        lineas.append("\n<b>🏨 Alojamientos, por noche los dos</b>")
+        lineas += [f'USD {p} · <a href="{html.escape(u)}">{html.escape(l.title())}</a>'
+                   for p, l, u in filas]
     telegram("\n".join(lineas), silencioso=True)
     e["resumen"] = ahora
 
@@ -468,7 +510,7 @@ def pasada(cfg, ruta_estado, dry_run=False):
                 e["avisadas"][clave(o)] = [ahora, o["precio"]]
                 avisos += 1
             e["vistas"][o["id"]] = ahora
-            if o["precio"] and o["lugar"] and o["tipo"] in ("vuelo", "paquete"):
+            if o["precio"] and o["lugar"] and o["tipo"] in ("vuelo", "paquete", "hotel"):
                 e["historial"].setdefault(clave(o), []).append([ahora, o["precio"]])
                 previo = e["ultimos"].get(clave(o))
                 if not previo or o.get("vigilada") or o["precio"] <= previo["precio"]:

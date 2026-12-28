@@ -248,7 +248,8 @@
           "origen": "?",
           "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-miami"
         }
-      ]
+      ],
+      "activa": false
     },
     {
       "nombre": "Fly4free",
@@ -456,5 +457,10 @@
       },
       "cada_horas": 1
     }
-  ]
+  ],
+  "alojamiento": {
+    "posada": 60,
+    "all_inclusive": 220,
+    "descuento_minimo_pct": 40
+  }
 }
