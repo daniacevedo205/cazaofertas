@@ -1,0 +1,44 @@
+name: cazaofertas
+
+on:
+  schedule:
+    - cron: "13,43 * * * *" # cada 30 minutos
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: Mandar solo un aviso de prueba
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: cazaofertas
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar ofertas
+        run: python3 cazaofertas.py ${{ inputs.prueba && '--test-aviso' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+      - name: Guardar memoria de precios
+        if: always()
+        run: |
+          [ -f estado.json ] || exit 0
+          git config user.name "cazaofertas"
+          git config user.email "cazaofertas@users.noreply.github.com"
+          git add estado.json
+          git diff --cached --quiet && exit 0
+          git commit -m "estado"
+          git pull --rebase
+          git push

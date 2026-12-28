@@ -1,0 +1,244 @@
+{
+  "avisar_imperdibles": true,
+  "factor_irrechazable": 0.65,
+  "tolerancia_cordoba_pct": 15,
+  "baja_minima_pct": 40,
+  "historial_minimo": 5,
+  "dias_sin_repetir": 5,
+  "avisar_falla_tras": 6,
+  "palabras_error_tarifa": [
+    "error de tarifa",
+    "tarifa error",
+    "error tarifario",
+    "error fare",
+    "mistake fare",
+    "precio error"
+  ],
+  "zonas": {
+    "Nordeste de Brasil": {
+      "vuelo": 350,
+      "paquete": 560,
+      "palabras": [
+        "porto de galinhas",
+        "maragogi",
+        "recife",
+        "maceio",
+        "praia da pipa",
+        "pipa",
+        "natal",
+        "fortaleza",
+        "jericoacoara",
+        "salvador",
+        "morro de sao paulo",
+        "porto seguro",
+        "trancoso",
+        "joao pessoa",
+        "fernando de noronha"
+      ]
+    },
+    "Río y sur de Brasil": {
+      "vuelo": 230,
+      "paquete": 380,
+      "palabras": [
+        "buzios",
+        "arraial do cabo",
+        "cabo frio",
+        "rio de janeiro",
+        "rio",
+        "angra dos reis",
+        "ilha grande",
+        "paraty",
+        "florianopolis",
+        "bombinhas",
+        "camboriu",
+        "san pablo",
+        "sao paulo"
+      ]
+    },
+    "Caribe": {
+      "vuelo": 480,
+      "paquete": 900,
+      "palabras": [
+        "punta cana",
+        "bayahibe",
+        "santo domingo",
+        "republica dominicana",
+        "cancun",
+        "playa del carmen",
+        "riviera maya",
+        "tulum",
+        "aruba",
+        "curazao",
+        "curacao",
+        "san andres",
+        "cartagena",
+        "jamaica",
+        "montego bay",
+        "varadero",
+        "la habana",
+        "cuba",
+        "bahamas",
+        "isla margarita",
+        "caribe"
+      ]
+    },
+    "Miami y Florida": {
+      "vuelo": 550,
+      "paquete": 950,
+      "palabras": [
+        "miami",
+        "fort lauderdale",
+        "orlando",
+        "florida"
+      ]
+    },
+    "Resto de EE.UU.": {
+      "vuelo": 600,
+      "paquete": 1100,
+      "palabras": [
+        "nueva york",
+        "new york",
+        "los angeles",
+        "las vegas",
+        "san francisco",
+        "chicago",
+        "estados unidos"
+      ]
+    },
+    "Europa": {
+      "vuelo": 750,
+      "paquete": 1300,
+      "palabras": [
+        "madrid",
+        "barcelona",
+        "roma",
+        "milan",
+        "paris",
+        "londres",
+        "lisboa",
+        "amsterdam",
+        "frankfurt",
+        "berlin",
+        "estambul",
+        "atenas",
+        "europa"
+      ]
+    },
+    "Asia, África y Oceanía": {
+      "vuelo": 950,
+      "paquete": 1800,
+      "palabras": [
+        "tokio",
+        "bangkok",
+        "bali",
+        "dubai",
+        "seul",
+        "beijing",
+        "shanghai",
+        "hong kong",
+        "singapur",
+        "delhi",
+        "tel aviv",
+        "el cairo",
+        "ciudad del cabo",
+        "johannesburgo",
+        "sidney",
+        "melbourne",
+        "auckland",
+        "maldivas"
+      ]
+    }
+  },
+  "fuentes": [
+    {
+      "nombre": "Promociones Aéreas",
+      "tipo": "rss",
+      "url": "https://promociones-aereas.com.ar/feed/"
+    },
+    {
+      "nombre": "Fly4free",
+      "tipo": "rss",
+      "url": "https://www.fly4free.com/feed/",
+      "sale_de": [
+        "buenos aires",
+        "cordoba",
+        "argentina",
+        "south america",
+        "montevideo",
+        "santiago"
+      ]
+    },
+    {
+      "nombre": "Aviasales (vuelos)",
+      "tipo": "travelpayouts",
+      "noches_min": 4,
+      "noches_max": 21,
+      "origenes": {
+        "COR": "Córdoba",
+        "BUE": "Buenos Aires"
+      },
+      "destinos": {
+        "REC": [
+          "Nordeste de Brasil",
+          "recife"
+        ],
+        "MCZ": [
+          "Nordeste de Brasil",
+          "maceio"
+        ],
+        "NAT": [
+          "Nordeste de Brasil",
+          "natal"
+        ],
+        "SSA": [
+          "Nordeste de Brasil",
+          "salvador"
+        ],
+        "FOR": [
+          "Nordeste de Brasil",
+          "fortaleza"
+        ],
+        "BPS": [
+          "Nordeste de Brasil",
+          "porto seguro"
+        ],
+        "RIO": [
+          "Río y sur de Brasil",
+          "rio"
+        ],
+        "FLN": [
+          "Río y sur de Brasil",
+          "florianopolis"
+        ],
+        "PUJ": [
+          "Caribe",
+          "punta cana"
+        ],
+        "CUN": [
+          "Caribe",
+          "cancun"
+        ],
+        "AUA": [
+          "Caribe",
+          "aruba"
+        ],
+        "CUR": [
+          "Caribe",
+          "curazao"
+        ],
+        "ADZ": [
+          "Caribe",
+          "san andres"
+        ],
+        "MIA": [
+          "Miami y Florida",
+          "miami"
+        ],
+        "MAD": [
+          "Europa",
+          "madrid"
+        ]
+      }
+    }
+  ]
+}
