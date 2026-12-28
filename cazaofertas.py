@@ -225,6 +225,45 @@ def fuente_travelpayouts(f, cfg):
     return ofertas
 
 
+def fuente_cualquier_destino(f, cfg):
+    """El vuelo más barato desde cada origen a cualquier lugar del mundo."""
+    token = os.environ.get("TRAVELPAYOUTS_TOKEN")
+    if not token:
+        return []
+    ciudades = {c["code"]: c for c in json.loads(
+        bajar("https://api.travelpayouts.com/data/es/cities.json")) if c.get("code")}
+    ofertas, ya = [], set()
+    for cod_origen, origen in f["origenes"].items():
+        q = urllib.parse.urlencode(dict(origin=cod_origen, currency="usd", one_way="false",
+                                        unique="true", sorting="price", limit=1000))
+        r = json.loads(bajar("https://api.travelpayouts.com/aviasales/v3/prices_for_dates?" + q,
+                             {"X-Access-Token": token}))
+        for v in sorted(r.get("data") or [], key=lambda v: v["price"]):
+            destino = v.get("destination", "")
+            ciudad = ciudades.get(destino, {})
+            if not v.get("return_at") or (cod_origen, destino) in ya \
+                    or destino in f["excluir"] or ciudad.get("country_code") in ("AR", None):
+                continue
+            ida, vuelta = v["departure_at"][:10], v["return_at"][:10]
+            noches = (datetime.fromisoformat(vuelta) - datetime.fromisoformat(ida)).days
+            if not f["noches_min"] <= noches <= f["noches_max"]:
+                continue
+            ya.add((cod_origen, destino))
+            nombre = ciudad.get("name") or (ciudad.get("name_translations") or {}).get("en") or destino
+            zona, _ = buscar_zona(nombre, cfg)
+            zona = zona or next((z for z, d in cfg["zonas"].items()
+                                 if ciudad["country_code"] in d.get("paises", [])), None)
+            ofertas.append(dict(
+                id=f"tp:{cod_origen}:{destino}:{ida}:{vuelta}:{round(v['price'])}",
+                titulo=f"Vuelo {origen} - {nombre}, {datetime.fromisoformat(ida):%d/%m/%Y} al "
+                       f"{datetime.fromisoformat(vuelta):%d/%m/%Y} ({noches} noches)",
+                detalle=detalle_vuelo(v), link="https://www.aviasales.com" + v.get("link", ""),
+                fuente=f["nombre"], tipo="vuelo", zona=zona, lugar=normalizar(nombre),
+                precio=round(v["price"]), origen=origen))
+        time.sleep(0.5)
+    return ofertas
+
+
 def fuente_paginas(f, cfg):
     """Precio "desde" publicado en el título o la descripción de páginas fijas."""
     ofertas, errores = [], []
@@ -281,7 +320,8 @@ def fuente_telegram(f, cfg):
     return ofertas
 
 
-FUENTES = {"rss": fuente_rss, "telegram": fuente_telegram, "travelpayouts": fuente_travelpayouts, "paginas": fuente_paginas}
+FUENTES = {"rss": fuente_rss, "telegram": fuente_telegram, "travelpayouts": fuente_travelpayouts,
+           "cualquier_destino": fuente_cualquier_destino, "paginas": fuente_paginas}
 
 
 # ---------- decidir si es irresistible ----------

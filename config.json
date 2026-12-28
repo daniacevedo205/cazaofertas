@@ -53,6 +53,9 @@
         "camboriu",
         "san pablo",
         "sao paulo"
+      ],
+      "paises": [
+        "BR"
       ]
     },
     "Caribe": {
@@ -80,6 +83,28 @@
         "bahamas",
         "isla margarita",
         "caribe"
+      ],
+      "paises": [
+        "DO",
+        "CU",
+        "JM",
+        "AW",
+        "CW",
+        "BS",
+        "PR",
+        "BB",
+        "TT",
+        "LC",
+        "AG",
+        "KY",
+        "TC",
+        "VG",
+        "VI",
+        "SX",
+        "BQ",
+        "MQ",
+        "GP",
+        "HT"
       ]
     },
     "Miami y Florida": {
@@ -103,6 +128,10 @@
         "san francisco",
         "chicago",
         "estados unidos"
+      ],
+      "paises": [
+        "US",
+        "CA"
       ]
     },
     "Europa": {
@@ -122,6 +151,34 @@
         "estambul",
         "atenas",
         "europa"
+      ],
+      "paises": [
+        "ES",
+        "PT",
+        "IT",
+        "FR",
+        "DE",
+        "GB",
+        "IE",
+        "NL",
+        "BE",
+        "CH",
+        "AT",
+        "GR",
+        "PL",
+        "CZ",
+        "HU",
+        "SE",
+        "NO",
+        "DK",
+        "FI",
+        "TR",
+        "HR",
+        "RO",
+        "BG",
+        "MT",
+        "IS",
+        "LU"
       ]
     },
     "Asia, África y Oceanía": {
@@ -146,6 +203,81 @@
         "melbourne",
         "auckland",
         "maldivas"
+      ],
+      "paises": [
+        "JP",
+        "TH",
+        "ID",
+        "AE",
+        "KR",
+        "CN",
+        "HK",
+        "SG",
+        "IN",
+        "IL",
+        "EG",
+        "ZA",
+        "AU",
+        "NZ",
+        "MV",
+        "VN",
+        "MY",
+        "PH",
+        "QA",
+        "MA",
+        "KE",
+        "TZ",
+        "LK",
+        "NP"
+      ]
+    },
+    "México y Centroamérica": {
+      "vuelo": 500,
+      "paquete": 950,
+      "palabras": [
+        "ciudad de mexico",
+        "panama",
+        "costa rica",
+        "san jose",
+        "guatemala"
+      ],
+      "paises": [
+        "MX",
+        "PA",
+        "CR",
+        "GT",
+        "SV",
+        "HN",
+        "NI",
+        "BZ"
+      ]
+    },
+    "Sudamérica": {
+      "vuelo": 180,
+      "paquete": 350,
+      "palabras": [
+        "santiago de chile",
+        "lima",
+        "cusco",
+        "bogota",
+        "medellin",
+        "montevideo",
+        "punta del este",
+        "asuncion",
+        "quito",
+        "guayaquil",
+        "santa cruz de la sierra",
+        "la paz"
+      ],
+      "paises": [
+        "CL",
+        "PE",
+        "CO",
+        "UY",
+        "PY",
+        "EC",
+        "BO",
+        "VE"
       ]
     }
   },
@@ -456,6 +588,35 @@
         ]
       },
       "cada_horas": 1
+    },
+    {
+      "nombre": "Aviasales (cualquier destino)",
+      "tipo": "cualquier_destino",
+      "cada_horas": 2,
+      "noches_min": 3,
+      "noches_max": 30,
+      "origenes": {
+        "COR": "Córdoba",
+        "BUE": "Buenos Aires"
+      },
+      "excluir": [
+        "ADZ",
+        "AUA",
+        "BPS",
+        "CUN",
+        "CUR",
+        "FLN",
+        "FOR",
+        "MAD",
+        "MCZ",
+        "MIA",
+        "NAT",
+        "PUJ",
+        "REC",
+        "SSA",
+        "RIO",
+        "GIG"
+      ]
     }
   ],
   "alojamiento": {
