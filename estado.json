@@ -4,6 +4,14 @@
    1798465541,
    394
   ],
+  "paquete|maragogi|Buenos Aires": [
+   1798466837,
+   435
+  ],
+  "paquete|porto de galinhas|Buenos Aires": [
+   1798466837,
+   476
+  ],
   "paquete|porto de galinhas|Córdoba": [
    1798465541,
    572
@@ -33,18 +41,28 @@
   "ATI Viajes": 0,
   "Aviasales (vuelos)": 0,
   "Fly4free": 0,
-  "Promociones Aéreas": 0
+  "Promociones Aéreas": 0,
+  "Ratamundo": 0,
+  "Ratamundo (Telegram)": 0
  },
  "historial": {
   "paquete|arraial do cabo|Buenos Aires": [
    [
     1798463676,
     389
+   ],
+   [
+    1798466837,
+    389
    ]
   ],
   "paquete|aruba|Buenos Aires": [
    [
     1798463676,
+    953
+   ],
+   [
+    1798466837,
     953
    ]
   ],
@@ -58,11 +76,19 @@
    [
     1798463676,
     435
+   ],
+   [
+    1798466837,
+    435
    ]
   ],
   "paquete|porto de galinhas|Buenos Aires": [
    [
     1798463676,
+    476
+   ],
+   [
+    1798466837,
     476
    ]
   ],
@@ -90,10 +116,22 @@
     739
    ]
   ],
+  "paquete|rio de janeiro|Buenos Aires": [
+   [
+    1798466837,
+    462
+   ]
+  ],
   "paquete|rio de janeiro|Córdoba": [
    [
     1798465541,
     404
+   ]
+  ],
+  "paquete|rio|Buenos Aires": [
+   [
+    1798466837,
+    475
    ]
   ],
   "vuelo|aruba|Buenos Aires": [
@@ -106,6 +144,12 @@
    [
     1798466436,
     635
+   ]
+  ],
+  "vuelo|barcelona|Buenos Aires": [
+   [
+    1798466837,
+    970
    ]
   ],
   "vuelo|cancun|Buenos Aires": [
@@ -168,6 +212,10 @@
    [
     1798466436,
     829
+   ],
+   [
+    1798466837,
+    1129
    ]
   ],
   "vuelo|madrid|Córdoba": [
@@ -190,6 +238,10 @@
    [
     1798466436,
     611
+   ],
+   [
+    1798466837,
+    704
    ]
   ],
   "vuelo|natal|Córdoba": [
@@ -206,6 +258,10 @@
    [
     1798466436,
     420
+   ],
+   [
+    1798466837,
+    367
    ]
   ],
   "vuelo|punta cana|Buenos Aires": [
@@ -236,6 +292,10 @@
    [
     1798466436,
     252
+   ],
+   [
+    1798466837,
+    306
    ]
   ],
   "vuelo|rio|Córdoba": [
@@ -267,14 +327,36 @@
  "revisadas": {
   "ATI Viajes": 1798465541,
   "Aviasales (vuelos)": 1798466436,
-  "Fly4free": 1798466436,
-  "Promociones Aéreas": 1798466436
+  "Fly4free": 1798466837,
+  "Promociones Aéreas": 1798466837,
+  "Ratamundo": 1798466837,
+  "Ratamundo (Telegram)": 1798466837
  },
  "ultimos": {
+  "paquete|arraial do cabo|Buenos Aires": {
+   "link": "https://t.me/Ratamundo/5641",
+   "precio": 389,
+   "t": 1798466837
+  },
+  "paquete|aruba|Buenos Aires": {
+   "link": "https://t.me/Ratamundo/5649",
+   "precio": 953,
+   "t": 1798466837
+  },
   "paquete|buzios|Córdoba": {
    "link": "https://www.ativiajes.com/paquetes/230/paquete-a-buzios-volando-desde-cordoba",
    "precio": 394,
    "t": 1798465541
+  },
+  "paquete|maragogi|Buenos Aires": {
+   "link": "https://t.me/Ratamundo/5650",
+   "precio": 435,
+   "t": 1798466837
+  },
+  "paquete|porto de galinhas|Buenos Aires": {
+   "link": "https://t.me/Ratamundo/5648",
+   "precio": 476,
+   "t": 1798466837
   },
   "paquete|porto de galinhas|Córdoba": {
    "link": "https://www.ativiajes.com/paquetes/240/paquete-a-porto-de-galinhas-volando-desde-cordoba",
@@ -286,10 +368,20 @@
    "precio": 739,
    "t": 1798465541
   },
+  "paquete|rio de janeiro|Buenos Aires": {
+   "link": "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-rio-de-janeiro-vuelos-directos-y-hotel-con-desayuno-en-buena-ubicacion-desde-buenos-aires-gol-jetsmart-pa-p.html",
+   "precio": 462,
+   "t": 1798466837
+  },
   "paquete|rio de janeiro|Córdoba": {
    "link": "https://www.ativiajes.com/paquetes/243/circuito-rio-de-janeiro-y-buzios-volando-desde-cordoba",
    "precio": 404,
    "t": 1798465541
+  },
+  "paquete|rio|Buenos Aires": {
+   "link": "https://t.me/Ratamundo/5646",
+   "precio": 475,
+   "t": 1798466837
   },
   "vuelo|aruba|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE1304AUA27041?t=AV18075996001807631400000590AEPBOGAUA18088266001808890800001010AUABOGEZE_bb89af4fb1efe5531549d5808ca0c623_48509&search_date=22122026&expected_price_uuid=01a29b88-67b1-8040-6c0b-276297de2dd3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9Afbsmp1N7u7pS5i6vreVw&expected_price_source=share&expected_price_currency=usd&expected_price=587",
@@ -300,6 +392,11 @@
    "link": "https://www.aviasales.com/search/COR2005AUA27051?t=AV18107979001810828200000565CORBOGAUA18114384001811485200000720AUABOGCOR_a9023ed8bdee2f1724be2abcd7682131_52526&search_date=22122026&expected_price_uuid=01a29baf-1d31-8040-2709-bd99fd34f380&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Cntb8BzvF9PGDba-MUzkTA&expected_price_source=share&expected_price_currency=usd&expected_price=635",
    "precio": 635,
    "t": 1798466436
+  },
+  "vuelo|barcelona|Buenos Aires": {
+   "link": "https://t.me/Ratamundo/5642",
+   "precio": 970,
+   "t": 1798466837
   },
   "vuelo|cancun|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE2704CUN04051?t=DM18087879001808825700000750EZEPUJCUN18094341001809486000000745CUNPUJEZE_4745ed5eebd9922ddfdb9baf06692499_51104&search_date=27122026&expected_price_uuid=01a2b721-fe9f-8040-a819-5efd0576da8e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qFwVURYqL0i9U-jevaXScQ&expected_price_source=share&expected_price_currency=usd&expected_price=625",
@@ -362,9 +459,9 @@
    "t": 1798466436
   },
   "vuelo|porto seguro|Buenos Aires": {
-   "link": "https://www.aviasales.com/search/BUE2802BPS07031?t=JA18038427001803857400000245EZEBPS18043806001804396500000265BPSEZE_58fa7a5bfe5d3ff3ae5a193c5a7f8ebd_34651&search_date=22122026&expected_price_uuid=01a29e4e-9053-8040-acc4-ab9e1e865866&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UAgmlHdHssnP-GF4ufUocw&expected_price_source=share&expected_price_currency=usd&expected_price=420",
-   "precio": 420,
-   "t": 1798466436
+   "link": "https://t.me/Ratamundo/5647",
+   "precio": 367,
+   "t": 1798466837
   },
   "vuelo|punta cana|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE2604PUJ06051?t=DM18087741001808799900000490EZEPUJ18095652001809597600000480PUJEZE_3342f08195c4cebae57293209ea73c2b_44281&search_date=24122026&expected_price_uuid=01a2a988-368a-8031-2afe-b114e4cee2f0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=b-YrgzaRG9baoKhkY_SJDA&expected_price_source=share&expected_price_currency=usd&expected_price=540",
@@ -428,14 +525,31 @@
   "https://promociones-aereas.com.ar/?p=370172": 1798463676,
   "https://promociones-aereas.com.ar/?p=370176": 1798463676,
   "https://promociones-aereas.com.ar/?p=370200": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370208": 1798466837,
   "https://promociones-aereas.com.ar/?p=370210": 1798466339,
   "https://promociones-aereas.com.ar/?p=370225": 1798464662,
   "https://promociones-aereas.com.ar/?p=370239": 1798464921,
+  "https://ratamundo.com/?p=67748": 1798466837,
+  "https://ratamundo.com/?p=67759": 1798466837,
   "https://www.fly4free.com/?p=787814": 1798463676,
   "pag:https://www.ativiajes.com/paquetes/230/paquete-a-buzios-volando-desde-cordoba:2026-12-28:394": 1798465541,
   "pag:https://www.ativiajes.com/paquetes/238/paquete-a-punta-cana-volando-desde-cordoba:2026-12-28:739": 1798465541,
   "pag:https://www.ativiajes.com/paquetes/240/paquete-a-porto-de-galinhas-volando-desde-cordoba:2026-12-28:572": 1798465541,
   "pag:https://www.ativiajes.com/paquetes/243/circuito-rio-de-janeiro-y-buzios-volando-desde-cordoba:2026-12-28:404": 1798465541,
+  "tg:Ratamundo/5640": 1798466837,
+  "tg:Ratamundo/5641": 1798466837,
+  "tg:Ratamundo/5642": 1798466837,
+  "tg:Ratamundo/5643": 1798466837,
+  "tg:Ratamundo/5644": 1798466837,
+  "tg:Ratamundo/5645": 1798466837,
+  "tg:Ratamundo/5646": 1798466837,
+  "tg:Ratamundo/5647": 1798466837,
+  "tg:Ratamundo/5648": 1798466837,
+  "tg:Ratamundo/5649": 1798466837,
+  "tg:Ratamundo/5650": 1798466837,
+  "tg:Ratamundo/5651": 1798466837,
+  "tg:Ratamundo/5652": 1798466837,
+  "tg:Ratamundo/5653": 1798466837,
   "tp:BUE:ADZ:2027-02-02:2027-02-11:781": 1798466436,
   "tp:BUE:AUA:2027-04-13:2027-04-27:587": 1798466436,
   "tp:BUE:BPS:2027-02-28:2027-03-07:420": 1798466436,
