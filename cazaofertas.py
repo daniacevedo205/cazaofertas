@@ -405,7 +405,8 @@ def pasada(cfg, ruta_estado, dry_run=False):
         try:
             ofertas = FUENTES[f["tipo"]](f, cfg)
             e["fallas"][f["nombre"]] = 0
-            e["revisadas"][f["nombre"]] = ahora
+            if ofertas:
+                e["revisadas"][f["nombre"]] = ahora
         except Exception as ex:
             n = e["fallas"].get(f["nombre"], 0) + 1
             e["fallas"][f["nombre"]] = n
