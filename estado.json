@@ -88,6 +88,10 @@
    [
     1798463676,
     1129
+   ],
+   [
+    1798466339,
+    866
    ]
   ],
   "vuelo|miami|?": [
@@ -113,8 +117,8 @@
  "revisadas": {
   "ATI Viajes": 1798465541,
   "Aviasales (vuelos)": 1798465541,
-  "Fly4free": 1798465541,
-  "Promociones Aéreas": 1798465541
+  "Fly4free": 1798466339,
+  "Promociones Aéreas": 1798466339
  },
  "ultimos": {
   "paquete|buzios|Córdoba": {
@@ -136,6 +140,11 @@
    "link": "https://www.ativiajes.com/paquetes/243/circuito-rio-de-janeiro-y-buzios-volando-desde-cordoba",
    "precio": 404,
    "t": 1798465541
+  },
+  "vuelo|madrid|Buenos Aires": {
+   "link": "https://promociones-aereas.com.ar/2026/12/madrid-desde-buenos-aires-opciones-en-verano-de-alla-avianca-rt-p.html",
+   "precio": 866,
+   "t": 1798466339
   }
  },
  "vistas": {
@@ -154,6 +163,7 @@
   "https://promociones-aereas.com.ar/?p=370172": 1798463676,
   "https://promociones-aereas.com.ar/?p=370176": 1798463676,
   "https://promociones-aereas.com.ar/?p=370200": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370210": 1798466339,
   "https://promociones-aereas.com.ar/?p=370225": 1798464662,
   "https://promociones-aereas.com.ar/?p=370239": 1798464921,
   "https://www.fly4free.com/?p=787814": 1798463676,
