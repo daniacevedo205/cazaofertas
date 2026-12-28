@@ -235,7 +235,28 @@ def fuente_paginas(f, cfg):
     return ofertas
 
 
-FUENTES = {"rss": fuente_rss, "travelpayouts": fuente_travelpayouts, "paginas": fuente_paginas}
+def fuente_telegram(f, cfg):
+    """Últimos mensajes de un canal público de Telegram (t.me/s/canal)."""
+    cruda = bajar(f"https://t.me/s/{f['canal']}").decode("utf-8", "replace")
+    ofertas = []
+    for bloque in cruda.split('data-post="')[1:]:
+        id_post = bloque.split('"', 1)[0]
+        m = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', bloque, re.S)
+        fecha = re.search(r'<time[^>]*datetime="([^"]+)"', bloque)
+        if not m or not fecha:
+            continue
+        if time.time() - datetime.fromisoformat(fecha.group(1)).timestamp() > 3 * DIA:
+            continue
+        texto = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<br ?/?>", "\n", m.group(1))))
+        titulo = " ".join(texto.split())[:160]
+        ofertas.append(dict(id=f"tg:{id_post}", titulo=titulo, link=f"https://t.me/{id_post}",
+                            fuente=f["nombre"], **interpretar(titulo, texto, cfg)))
+    if 'data-post="' not in cruda:
+        raise RuntimeError("el canal no muestra mensajes")
+    return ofertas
+
+
+FUENTES = {"rss": fuente_rss, "telegram": fuente_telegram, "travelpayouts": fuente_travelpayouts, "paginas": fuente_paginas}
 
 
 # ---------- decidir si es irresistible ----------

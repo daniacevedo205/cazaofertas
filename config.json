@@ -162,6 +162,95 @@
       }
     },
     {
+      "nombre": "Ratamundo",
+      "tipo": "rss",
+      "url": "https://www.ratamundo.com/feed/"
+    },
+    {
+      "nombre": "Ratamundo (Telegram)",
+      "tipo": "telegram",
+      "canal": "Ratamundo"
+    },
+    {
+      "nombre": "Despegar",
+      "tipo": "paginas",
+      "cada_horas": 2,
+      "paginas": [
+        {
+          "titulo": "Paquete a Porto de Galinhas (Despegar)",
+          "tipo": "paquete",
+          "lugar": "porto de galinhas",
+          "zona": "Nordeste de Brasil",
+          "origen": "?",
+          "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-porto+de+galinhas"
+        },
+        {
+          "titulo": "Paquete a Maragogi (Despegar)",
+          "tipo": "paquete",
+          "lugar": "maragogi",
+          "zona": "Nordeste de Brasil",
+          "origen": "?",
+          "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-maragogi"
+        },
+        {
+          "titulo": "Paquete a Maceió (Despegar)",
+          "tipo": "paquete",
+          "lugar": "maceio",
+          "zona": "Nordeste de Brasil",
+          "origen": "?",
+          "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-maceio"
+        },
+        {
+          "titulo": "Paquete a Natal (Despegar)",
+          "tipo": "paquete",
+          "lugar": "natal",
+          "zona": "Nordeste de Brasil",
+          "origen": "?",
+          "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-natal"
+        },
+        {
+          "titulo": "Paquete a Río de Janeiro (Despegar)",
+          "tipo": "paquete",
+          "lugar": "rio de janeiro",
+          "zona": "Río y sur de Brasil",
+          "origen": "?",
+          "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-rio+de+janeiro"
+        },
+        {
+          "titulo": "Paquete a Búzios (Despegar)",
+          "tipo": "paquete",
+          "lugar": "buzios",
+          "zona": "Río y sur de Brasil",
+          "origen": "?",
+          "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-buzios"
+        },
+        {
+          "titulo": "Paquete a Punta Cana (Despegar)",
+          "tipo": "paquete",
+          "lugar": "punta cana",
+          "zona": "Caribe",
+          "origen": "?",
+          "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-punta+cana"
+        },
+        {
+          "titulo": "Paquete a Cancún (Despegar)",
+          "tipo": "paquete",
+          "lugar": "cancun",
+          "zona": "Caribe",
+          "origen": "?",
+          "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-cancun"
+        },
+        {
+          "titulo": "Paquete a Miami (Despegar)",
+          "tipo": "paquete",
+          "lugar": "miami",
+          "zona": "Miami y Florida",
+          "origen": "?",
+          "url": "https://www.despegar.com.ar/paquetes/pg1/paquetes-a-miami"
+        }
+      ]
+    },
+    {
       "nombre": "Fly4free",
       "tipo": "rss",
       "url": "https://www.fly4free.com/feed/",
