@@ -65,6 +65,92 @@
    151
   ]
  },
+ "avisos": [
+  {
+   "detalle": "",
+   "fuente": "Promociones Aéreas",
+   "link": "https://promociones-aereas.com.ar/2026/12/hotel-en-fortaleza-estrellas-con-desayuno-hotel-diogo-ho-p.html",
+   "lugar": "fortaleza",
+   "motivo": "",
+   "origen": "?",
+   "precio": 34,
+   "t": 1798482613,
+   "tipo": "hotel",
+   "titulo": "hotel en fortaleza estrellas con desayuno hotel diogo ho p"
+  },
+  {
+   "detalle": "",
+   "fuente": "Promociones Aéreas",
+   "link": "https://promociones-aereas.com.ar/2026/12/all-inclusive-en-playa-del-carmen-the-fives-beach-ho-p.html",
+   "lugar": "playa del carmen",
+   "motivo": "",
+   "origen": "?",
+   "precio": 138,
+   "t": 1798482613,
+   "tipo": "hotel",
+   "titulo": "all inclusive en playa del carmen the fives beach ho p"
+  },
+  {
+   "detalle": "",
+   "fuente": "Promociones Aéreas",
+   "link": "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
+   "lugar": "arraial do cabo",
+   "motivo": "",
+   "origen": "Buenos Aires",
+   "precio": 380,
+   "t": 1798482613,
+   "tipo": "paquete",
+   "titulo": "tremendos paquetes a arraial do cabo vuelos directos y hotel con desayuno desde buenos aires gol pa p"
+  },
+  {
+   "detalle": "",
+   "fuente": "Promociones Aéreas",
+   "link": "https://promociones-aereas.com.ar/2026/12/paquetazos-all-inclusive-a-cancun-y-con-vuelo-directo-desde-bs-as-aerolineas-argentinas-pa-p.html",
+   "lugar": "cancun",
+   "motivo": "",
+   "origen": "Buenos Aires",
+   "precio": 861,
+   "t": 1798482613,
+   "tipo": "paquete",
+   "titulo": "paquetazos all inclusive a cancun y con vuelo directo desde bs as aerolineas argentinas pa p"
+  },
+  {
+   "detalle": "",
+   "fuente": "Promociones Aéreas",
+   "link": "https://promociones-aereas.com.ar/2026/12/viaja-a-natal-paquetes-vuelos-directos-y-hotel-en-ponta-negra-desde-buenos-aires-gol-jetsmart-pa-p.html",
+   "lugar": "natal",
+   "motivo": "",
+   "origen": "Buenos Aires",
+   "precio": 474,
+   "t": 1798482613,
+   "tipo": "paquete",
+   "titulo": "viaja a natal paquetes vuelos directos y hotel en ponta negra desde buenos aires gol jetsmart pa p"
+  },
+  {
+   "detalle": "",
+   "fuente": "Promociones Aéreas",
+   "link": "https://promociones-aereas.com.ar/2026/12/paquetes-a-tamandare-vuelos-directos-y-alojamiento-desde-buenos-aires-jetsmart-pa-p.html",
+   "lugar": "recife",
+   "motivo": "",
+   "origen": "Buenos Aires",
+   "precio": 511,
+   "t": 1798482613,
+   "tipo": "paquete",
+   "titulo": "paquetes a tamandare vuelos directos y alojamiento desde buenos aires jetsmart pa p"
+  },
+  {
+   "detalle": "",
+   "fuente": "Aviasales",
+   "link": "https://www.aviasales.com/search/BUE1801SCL22011?t=JA18003126001800321120000142AEPSCL18006025801800610200000127SCLAEP_abe36052c08c894f051ae33a64ca7ada_12428&search_date=23122026&expected_price_uuid=01a2a291-9765-8040-2fd8-b1690f997870&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9kiT_ygOBnJrMsY1p-BSBQ&expected_price_source=share&expected_price_currency=usd&expected_price=151",
+   "lugar": "santiago de chile (cl)",
+   "motivo": "",
+   "origen": "Buenos Aires",
+   "precio": 151,
+   "t": 1798467244,
+   "tipo": "vuelo",
+   "titulo": "Buenos Aires–Santiago de Chile"
+  }
+ ],
  "fallas": {
   "ATI Viajes": 0,
   "Aviasales (cualquier destino)": 0,

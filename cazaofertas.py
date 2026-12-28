@@ -485,7 +485,7 @@ def resumen_semanal(e, ahora):
 # ---------- una pasada ----------
 
 def cargar_estado(ruta):
-    vacio = dict(vistas={}, historial={}, avisadas={}, fallas={}, revisadas={}, ultimos={}, resumen=0)
+    vacio = dict(vistas={}, historial={}, avisadas={}, fallas={}, revisadas={}, ultimos={}, resumen=0, avisos=[])
     return {**vacio, **json.loads(ruta.read_text("utf-8"))} if ruta.exists() else vacio
 
 
@@ -494,6 +494,7 @@ def guardar_estado(ruta, e, ahora):
     e["historial"] = {k: [x for x in v if ahora - x[0] < 180 * DIA][-200:]
                       for k, v in e["historial"].items()}
     e["ultimos"] = {k: v for k, v in e["ultimos"].items() if ahora - v["t"] < 8 * DIA}
+    e["avisos"] = [a for a in e["avisos"] if ahora - a["t"] < 3 * DIA][-60:]
     tmp = ruta.with_suffix(".tmp")
     tmp.write_text(json.dumps(e, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
     tmp.replace(ruta)
@@ -552,6 +553,10 @@ def pasada(cfg, ruta_estado, dry_run=False):
                     raise
                 e["avisadas"][clave(o)] = [ahora, o["precio"]]
                 avisos += 1
+                # Lo que se avisó en los últimos días: Claude lo revisa y lo pasa a la página.
+                e["avisos"].append(dict(t=ahora, motivo=motivo, detalle=o.get("detalle", ""),
+                                        **{k: o[k] for k in ("titulo", "tipo", "origen", "lugar",
+                                                             "precio", "link", "fuente")}))
             e["vistas"][o["id"]] = ahora
             if o["precio"] and o["lugar"] and o["tipo"] in ("vuelo", "paquete", "hotel"):
                 e["historial"].setdefault(clave(o), []).append([ahora, o["precio"]])
