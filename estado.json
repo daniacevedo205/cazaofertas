@@ -1,10 +1,5 @@
 {
- "avisadas": {
-  "vuelo|miami|?": [
-   1798463676,
-   298
-  ]
- },
+ "avisadas": {},
  "fallas": {
   "Aviasales (vuelos)": 0,
   "Fly4free": 0,
@@ -56,7 +51,7 @@
   "vuelo|miami|?": [
    [
     1798463676,
-    298
+    894
    ]
   ],
   "vuelo|miami|Buenos Aires": [

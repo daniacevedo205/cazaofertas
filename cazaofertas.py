@@ -57,6 +57,9 @@ DESCUENTO_DESPUES = re.compile(r"^\s*(?:off|de descuento|de regalo|menos)\b")
 DESCUENTO_ANTES = re.compile(r"(?:descuentos? (?:de )?(?:hasta )?|ahorra (?:hasta )?|cupon (?:de )?)$")
 
 
+CUOTAS_ANTES = re.compile(r"(?:(\d{1,2}) )?(?:cuotas?|pagos)(?: (?:sin interes|fijas|iguales))* (?:de|desde) $")
+
+
 def extraer_precio(texto):
     """Precio en USD por persona, o None. Saltea descuentos ('U$D 300 OFF')."""
     t = normalizar(texto)
@@ -64,6 +67,12 @@ def extraer_precio(texto):
         if DESCUENTO_DESPUES.search(t[m.end():]) or DESCUENTO_ANTES.search(t[:m.start()]):
             continue
         valor = int(re.sub(r"[.,]", "", m.group(1)))
+        # "3 cuotas de U$D 298" son 894; sin cantidad de cuotas no se sabe el total.
+        cuota = CUOTAS_ANTES.search(t[:m.start()])
+        if cuota:
+            if not cuota.group(1):
+                continue
+            valor *= int(cuota.group(1))
         if re.search(r"(?:para|por|x) (?:2|dos) personas|total (?:para|por) (?:2|dos)", t):
             valor /= 2
         return round(valor)
