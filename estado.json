@@ -1,0 +1,93 @@
+{
+ "avisadas": {
+  "vuelo|miami|?": [
+   1798463676,
+   298
+  ]
+ },
+ "fallas": {
+  "Aviasales (vuelos)": 0,
+  "Fly4free": 0,
+  "Promociones Aéreas": 0
+ },
+ "historial": {
+  "paquete|arraial do cabo|Buenos Aires": [
+   [
+    1798463676,
+    389
+   ]
+  ],
+  "paquete|aruba|Buenos Aires": [
+   [
+    1798463676,
+    953
+   ]
+  ],
+  "paquete|maragogi|Buenos Aires": [
+   [
+    1798463676,
+    435
+   ]
+  ],
+  "paquete|porto de galinhas|Buenos Aires": [
+   [
+    1798463676,
+    476
+   ]
+  ],
+  "paquete|praia da pipa|Buenos Aires": [
+   [
+    1798463676,
+    490
+   ]
+  ],
+  "paquete|punta cana|Buenos Aires": [
+   [
+    1798463676,
+    1057
+   ]
+  ],
+  "vuelo|madrid|Buenos Aires": [
+   [
+    1798463676,
+    1129
+   ]
+  ],
+  "vuelo|miami|?": [
+   [
+    1798463676,
+    298
+   ]
+  ],
+  "vuelo|miami|Buenos Aires": [
+   [
+    1798463676,
+    704
+   ]
+  ],
+  "vuelo|porto seguro|Buenos Aires": [
+   [
+    1798463676,
+    367
+   ]
+  ]
+ },
+ "vistas": {
+  "https://promociones-aereas.com.ar/?p=369951": 1798463676,
+  "https://promociones-aereas.com.ar/?p=369954": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370051": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370081": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370115": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370126": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370150": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370153": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370157": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370161": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370165": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370170": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370172": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370176": 1798463676,
+  "https://promociones-aereas.com.ar/?p=370200": 1798463676,
+  "https://www.fly4free.com/?p=787814": 1798463676
+ }
+}
