@@ -250,15 +250,18 @@ def fuente_cualquier_destino(f, cfg):
                 continue
             ya.add((cod_origen, destino))
             nombre = ciudad.get("name") or (ciudad.get("name_translations") or {}).get("en") or destino
-            zona, _ = buscar_zona(nombre, cfg)
-            zona = zona or next((z for z, d in cfg["zonas"].items()
-                                 if ciudad["country_code"] in d.get("paises", [])), None)
+            # La zona sale del país: hay ciudades con el mismo nombre (Barcelona, Córdoba).
+            pais = ciudad["country_code"]
+            zona = next((z for z, d in cfg["zonas"].items() if pais in d.get("paises", [])), None)
+            if pais in ("BR", "US"):  # dentro de estos países el tope depende de la ciudad
+                propia, _ = buscar_zona(nombre, cfg)
+                zona = propia if propia in ("Nordeste de Brasil", "Miami y Florida") else zona
             ofertas.append(dict(
                 id=f"tp:{cod_origen}:{destino}:{ida}:{vuelta}:{round(v['price'])}",
-                titulo=f"Vuelo {origen} - {nombre}, {datetime.fromisoformat(ida):%d/%m/%Y} al "
+                titulo=f"Vuelo {origen} - {nombre} ({pais}), {datetime.fromisoformat(ida):%d/%m/%Y} al "
                        f"{datetime.fromisoformat(vuelta):%d/%m/%Y} ({noches} noches)",
                 detalle=detalle_vuelo(v), link="https://www.aviasales.com" + v.get("link", ""),
-                fuente=f["nombre"], tipo="vuelo", zona=zona, lugar=normalizar(nombre),
+                fuente=f["nombre"], tipo="vuelo", zona=zona, lugar=f"{normalizar(nombre)} ({pais.lower()})",
                 precio=round(v["price"]), origen=origen))
         time.sleep(0.5)
     return ofertas
