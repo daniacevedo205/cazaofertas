@@ -178,7 +178,39 @@ def fuente_travelpayouts(f, cfg):
     return ofertas
 
 
-FUENTES = {"rss": fuente_rss, "travelpayouts": fuente_travelpayouts}
+def fuente_paginas(f, cfg):
+    """Precio "desde" publicado en el título o la descripción de páginas fijas."""
+    ofertas, errores = [], []
+    dia = f"{datetime.now(timezone.utc):%Y-%m-%d}"
+    for p in f["paginas"]:
+        try:
+            cruda = bajar(p["url"]).decode("utf-8", "replace")
+        except Exception as e:  # una página caída no frena a las demás
+            errores.append(f"{p['titulo']}: {e}")
+            continue
+        finally:
+            time.sleep(1)
+        textos = re.findall(r"<title[^>]*>(.*?)</title>", cruda, re.S | re.I)[:1]
+        for meta in re.findall(r"<meta\b[^>]*>", cruda, re.I):
+            if re.search(r"""(?:name|property)=["'](?:og:)?(?:description|title)["']""", meta, re.I):
+                textos += re.findall(r"""content=(["'])(.*?)\1""", meta, re.S)
+        textos = [html.unescape(t[1] if isinstance(t, tuple) else t) for t in textos]
+        precio = next((x for x in map(extraer_precio, textos) if x), None)
+        if not precio or not any(contiene(normalizar(t), p["lugar"]) for t in textos):
+            errores.append(f"{p['titulo']}: sin precio reconocible")
+            continue
+        ofertas.append(dict(id=f"pag:{p['url']}:{dia}:{precio}", titulo=p["titulo"],
+                            link=p["url"], fuente=f["nombre"], tipo=p["tipo"], zona=p["zona"],
+                            lugar=p["lugar"], precio=precio, origen=p.get("origen", "Córdoba"),
+                            vigilada=True))
+    for e in errores:
+        print(f"  aviso {f['nombre']}: {e}", file=sys.stderr)
+    if not ofertas:
+        raise RuntimeError(errores[0] if errores else "sin páginas")
+    return ofertas
+
+
+FUENTES = {"rss": fuente_rss, "travelpayouts": fuente_travelpayouts, "paginas": fuente_paginas}
 
 
 # ---------- decidir si es irresistible ----------
@@ -226,7 +258,8 @@ def repetida(o, avisadas, cfg, ahora):
     previa = avisadas.get(clave(o))
     if not previa or o["precio"] is None or previa[1] is None:
         return False
-    reciente = ahora - previa[0] < cfg["dias_sin_repetir"] * DIA
+    dias = 30 if o.get("vigilada") else cfg["dias_sin_repetir"]
+    reciente = ahora - previa[0] < dias * DIA
     return reciente and o["precio"] > previa[1] * 0.95
 
 
@@ -256,7 +289,8 @@ def mostrar_chat_id():
 def telegram(texto, silencioso=False):
     token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
     datos = urllib.parse.urlencode(dict(chat_id=chat, text=texto, parse_mode="HTML",
-                                        disable_notification=str(silencioso).lower())).encode()
+                                        disable_notification=str(silencioso).lower(),
+                                        disable_web_page_preview="true")).encode()
     try:
         bajar(f"https://api.telegram.org/bot{token}/sendMessage", datos=datos)
     except urllib.error.HTTPError as e:
@@ -296,10 +330,30 @@ def mensaje(o, motivo):
             f"{html.escape(o['link'])}")
 
 
+def resumen_semanal(e, ahora):
+    """Los lunes desde las 9 (Argentina), en silencio. La primera vez, enseguida."""
+    ar = datetime.fromtimestamp(ahora - 3 * 3600, timezone.utc)
+    primera = not e["resumen"]
+    if not telegram_listo() or not e["ultimos"] or not (
+            primera or (ar.weekday() == 0 and ar.hour >= 9 and ahora - e["resumen"] > 2 * DIA)):
+        return
+    lineas = ["📋 <b>Lo más barato de estos días</b>", "Precio por persona, a confirmar en cada página."]
+    for tipo, titulo in (("vuelo", "✈️ Vuelos"), ("paquete", "🧳 Paquetes")):
+        for origen in ("Córdoba", "Buenos Aires"):
+            filas = sorted((v["precio"], k.split("|")[1], v["link"]) for k, v in e["ultimos"].items()
+                           if k.split("|")[0] == tipo and k.split("|")[2] == origen)[:6]
+            if filas:
+                lineas.append(f"\n<b>{titulo} desde {origen}</b>")
+                lineas += [f'USD {p} · <a href="{html.escape(u)}">{html.escape(l.title())}</a>'
+                           for p, l, u in filas]
+    telegram("\n".join(lineas), silencioso=True)
+    e["resumen"] = ahora
+
+
 # ---------- una pasada ----------
 
 def cargar_estado(ruta):
-    vacio = dict(vistas={}, historial={}, avisadas={}, fallas={})
+    vacio = dict(vistas={}, historial={}, avisadas={}, fallas={}, revisadas={}, ultimos={}, resumen=0)
     return {**vacio, **json.loads(ruta.read_text("utf-8"))} if ruta.exists() else vacio
 
 
@@ -307,6 +361,7 @@ def guardar_estado(ruta, e, ahora):
     e["vistas"] = {k: v for k, v in e["vistas"].items() if ahora - v < 90 * DIA}
     e["historial"] = {k: [x for x in v if ahora - x[0] < 180 * DIA][-200:]
                       for k, v in e["historial"].items()}
+    e["ultimos"] = {k: v for k, v in e["ultimos"].items() if ahora - v["t"] < 8 * DIA}
     tmp = ruta.with_suffix(".tmp")
     tmp.write_text(json.dumps(e, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
     tmp.replace(ruta)
@@ -318,9 +373,13 @@ def pasada(cfg, ruta_estado, dry_run=False):
     for f in cfg["fuentes"]:
         if not f.get("activa", True):
             continue
+        espera = f.get("cada_horas", 0) * 3600 - 600
+        if not dry_run and ahora - e["revisadas"].get(f["nombre"], 0) < espera:
+            continue
         try:
             ofertas = FUENTES[f["tipo"]](f, cfg)
             e["fallas"][f["nombre"]] = 0
+            e["revisadas"][f["nombre"]] = ahora
         except Exception as ex:
             n = e["fallas"].get(f["nombre"], 0) + 1
             e["fallas"][f["nombre"]] = n
@@ -335,6 +394,13 @@ def pasada(cfg, ruta_estado, dry_run=False):
                 continue
             nuevas += 1
             motivo, explicacion = evaluar(o, e["historial"], cfg)
+            # La primera vez que se mira una página se toma como punto de partida:
+            # después avisa cuando baja, no por el precio que ya tenía.
+            if motivo and o.get("vigilada") and clave(o) not in e["avisadas"] \
+                    and not motivo.startswith("irrechazable"):
+                motivo, explicacion = None, f"punto de partida ({motivo})"
+                if not dry_run:
+                    e["avisadas"][clave(o)] = [ahora, o["precio"]]
             if motivo and repetida(o, e["avisadas"], cfg, ahora):
                 motivo, explicacion = None, "ya avisada hace poco a precio similar"
             if dry_run:
@@ -356,8 +422,14 @@ def pasada(cfg, ruta_estado, dry_run=False):
             e["vistas"][o["id"]] = ahora
             if o["precio"] and o["lugar"] and o["tipo"] in ("vuelo", "paquete"):
                 e["historial"].setdefault(clave(o), []).append([ahora, o["precio"]])
+                previo = e["ultimos"].get(clave(o))
+                if not previo or o.get("vigilada") or o["precio"] <= previo["precio"]:
+                    e["ultimos"][clave(o)] = dict(t=ahora, precio=o["precio"], link=o["link"])
     if not dry_run:
-        guardar_estado(ruta_estado, e, ahora)
+        try:
+            resumen_semanal(e, ahora)
+        finally:
+            guardar_estado(ruta_estado, e, ahora)
     print(f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC: {nuevas} nuevas, {avisos} avisos")
 
 

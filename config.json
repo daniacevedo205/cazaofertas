@@ -169,6 +169,125 @@
       ]
     },
     {
+      "nombre": "Turismocity",
+      "tipo": "paginas",
+      "cada_horas": 2,
+      "paginas": [
+        {
+          "titulo": "Vuelos a Río de Janeiro desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "rio de janeiro",
+          "zona": "Río y sur de Brasil",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-RIO-rio_de_janeiro?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Recife desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "recife",
+          "zona": "Nordeste de Brasil",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-REC-recife?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Punta Cana desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "punta cana",
+          "zona": "Caribe",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-PUJ-punta_cana?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Miami desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "miami",
+          "zona": "Miami y Florida",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-MIA-miami?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Florianópolis desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "florianopolis",
+          "zona": "Río y sur de Brasil",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-FLN-florianopolis?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Maceió desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "maceio",
+          "zona": "Nordeste de Brasil",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-MCZ-maceio?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Natal desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "natal",
+          "zona": "Nordeste de Brasil",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-NAT-natal?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Salvador desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "salvador",
+          "zona": "Nordeste de Brasil",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-SSA-salvador?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Cancún desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "cancun",
+          "zona": "Caribe",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-CUN-cancun?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Aruba desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "aruba",
+          "zona": "Caribe",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-AUA-aruba?from=COR"
+        },
+        {
+          "titulo": "Vuelos a Madrid desde Córdoba",
+          "tipo": "vuelo",
+          "lugar": "madrid",
+          "zona": "Europa",
+          "url": "https://www.turismocity.com.ar/vuelos-baratos-a-MAD-madrid?from=COR"
+        }
+      ]
+    },
+    {
+      "nombre": "ATI Viajes",
+      "tipo": "paginas",
+      "cada_horas": 2,
+      "paginas": [
+        {
+          "titulo": "Paquete a Búzios desde Córdoba",
+          "tipo": "paquete",
+          "lugar": "buzios",
+          "zona": "Río y sur de Brasil",
+          "url": "https://www.ativiajes.com/paquetes/230/paquete-a-buzios-volando-desde-cordoba"
+        },
+        {
+          "titulo": "Paquete a Río y Búzios desde Córdoba",
+          "tipo": "paquete",
+          "lugar": "rio de janeiro",
+          "zona": "Río y sur de Brasil",
+          "url": "https://www.ativiajes.com/paquetes/243/circuito-rio-de-janeiro-y-buzios-volando-desde-cordoba"
+        },
+        {
+          "titulo": "Paquete a Porto de Galinhas desde Córdoba",
+          "tipo": "paquete",
+          "lugar": "porto de galinhas",
+          "zona": "Nordeste de Brasil",
+          "url": "https://www.ativiajes.com/paquetes/240/paquete-a-porto-de-galinhas-volando-desde-cordoba"
+        },
+        {
+          "titulo": "Paquete a Punta Cana desde Córdoba",
+          "tipo": "paquete",
+          "lugar": "punta cana",
+          "zona": "Caribe",
+          "url": "https://www.ativiajes.com/paquetes/238/paquete-a-punta-cana-volando-desde-cordoba"
+        }
+      ]
+    },
+    {
       "nombre": "Aviasales (vuelos)",
       "tipo": "travelpayouts",
       "noches_min": 4,

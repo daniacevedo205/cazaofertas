@@ -9,6 +9,10 @@ on:
         description: Mandar solo un aviso de prueba
         type: boolean
         default: false
+      simular:
+        description: Mostrar todo en el registro, sin avisar ni guardar
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,7 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Buscar ofertas
-        run: python3 cazaofertas.py ${{ inputs.prueba && '--test-aviso' || '' }}
+        run: python3 cazaofertas.py ${{ inputs.prueba && '--test-aviso' || inputs.simular && '--dry-run' || '' }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
