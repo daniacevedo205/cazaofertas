@@ -15,6 +15,18 @@
   "paquete|rio de janeiro|Córdoba": [
    1798465541,
    404
+  ],
+  "vuelo|florianopolis|Buenos Aires": [
+   1798466436,
+   217
+  ],
+  "vuelo|maceio|Buenos Aires": [
+   1798466436,
+   342
+  ],
+  "vuelo|recife|Buenos Aires": [
+   1798466436,
+   350
   ]
  },
  "fallas": {
@@ -84,6 +96,66 @@
     404
    ]
   ],
+  "vuelo|aruba|Buenos Aires": [
+   [
+    1798466436,
+    587
+   ]
+  ],
+  "vuelo|aruba|Córdoba": [
+   [
+    1798466436,
+    635
+   ]
+  ],
+  "vuelo|cancun|Buenos Aires": [
+   [
+    1798466436,
+    625
+   ]
+  ],
+  "vuelo|cancun|Córdoba": [
+   [
+    1798466436,
+    822
+   ]
+  ],
+  "vuelo|curazao|Buenos Aires": [
+   [
+    1798466436,
+    734
+   ]
+  ],
+  "vuelo|florianopolis|Buenos Aires": [
+   [
+    1798466436,
+    217
+   ]
+  ],
+  "vuelo|florianopolis|Córdoba": [
+   [
+    1798466436,
+    332
+   ]
+  ],
+  "vuelo|fortaleza|Buenos Aires": [
+   [
+    1798466436,
+    535
+   ]
+  ],
+  "vuelo|maceio|Buenos Aires": [
+   [
+    1798466436,
+    342
+   ]
+  ],
+  "vuelo|maceio|Córdoba": [
+   [
+    1798466436,
+    703
+   ]
+  ],
   "vuelo|madrid|Buenos Aires": [
    [
     1798463676,
@@ -92,6 +164,16 @@
    [
     1798466339,
     866
+   ],
+   [
+    1798466436,
+    829
+   ]
+  ],
+  "vuelo|madrid|Córdoba": [
+   [
+    1798466436,
+    981
    ]
   ],
   "vuelo|miami|?": [
@@ -104,20 +186,89 @@
    [
     1798463676,
     704
+   ],
+   [
+    1798466436,
+    611
+   ]
+  ],
+  "vuelo|natal|Córdoba": [
+   [
+    1798466436,
+    945
    ]
   ],
   "vuelo|porto seguro|Buenos Aires": [
    [
     1798463676,
     367
+   ],
+   [
+    1798466436,
+    420
+   ]
+  ],
+  "vuelo|punta cana|Buenos Aires": [
+   [
+    1798466436,
+    540
+   ]
+  ],
+  "vuelo|punta cana|Córdoba": [
+   [
+    1798466436,
+    673
+   ]
+  ],
+  "vuelo|recife|Buenos Aires": [
+   [
+    1798466436,
+    350
+   ]
+  ],
+  "vuelo|recife|Córdoba": [
+   [
+    1798466436,
+    572
+   ]
+  ],
+  "vuelo|rio|Buenos Aires": [
+   [
+    1798466436,
+    252
+   ]
+  ],
+  "vuelo|rio|Córdoba": [
+   [
+    1798466436,
+    628
+   ]
+  ],
+  "vuelo|salvador|Buenos Aires": [
+   [
+    1798466436,
+    435
+   ]
+  ],
+  "vuelo|salvador|Córdoba": [
+   [
+    1798466436,
+    726
+   ]
+  ],
+  "vuelo|san andres|Buenos Aires": [
+   [
+    1798466436,
+    781
    ]
   ]
  },
  "resumen": 1798465541,
  "revisadas": {
   "ATI Viajes": 1798465541,
-  "Fly4free": 1798466339,
-  "Promociones Aéreas": 1798466339
+  "Aviasales (vuelos)": 1798466436,
+  "Fly4free": 1798466436,
+  "Promociones Aéreas": 1798466436
  },
  "ultimos": {
   "paquete|buzios|Córdoba": {
@@ -140,10 +291,125 @@
    "precio": 404,
    "t": 1798465541
   },
+  "vuelo|aruba|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE1304AUA27041?t=AV18075996001807631400000590AEPBOGAUA18088266001808890800001010AUABOGEZE_bb89af4fb1efe5531549d5808ca0c623_48509&search_date=22122026&expected_price_uuid=01a29b88-67b1-8040-6c0b-276297de2dd3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9Afbsmp1N7u7pS5i6vreVw&expected_price_source=share&expected_price_currency=usd&expected_price=587",
+   "precio": 587,
+   "t": 1798466436
+  },
+  "vuelo|aruba|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR2005AUA27051?t=AV18107979001810828200000565CORBOGAUA18114384001811485200000720AUABOGCOR_a9023ed8bdee2f1724be2abcd7682131_52526&search_date=22122026&expected_price_uuid=01a29baf-1d31-8040-2709-bd99fd34f380&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Cntb8BzvF9PGDba-MUzkTA&expected_price_source=share&expected_price_currency=usd&expected_price=635",
+   "precio": 635,
+   "t": 1798466436
+  },
+  "vuelo|cancun|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE2704CUN04051?t=DM18087879001808825700000750EZEPUJCUN18094341001809486000000745CUNPUJEZE_4745ed5eebd9922ddfdb9baf06692499_51104&search_date=27122026&expected_price_uuid=01a2b721-fe9f-8040-a819-5efd0576da8e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qFwVURYqL0i9U-jevaXScQ&expected_price_source=share&expected_price_currency=usd&expected_price=625",
+   "precio": 625,
+   "t": 1798466436
+  },
+  "vuelo|cancun|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR0501CUN12011?t=DM17991096001799148900000775CORPUJCUN17997375001799811840001119CUNPTYCOR_5aa0a76b15952ebe9e29fddcecb8d675_68082&search_date=23122026&expected_price_uuid=01a2a3c5-17db-8040-6f6a-3cd26e44c75b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hETfnzBv9VJNeP45-m_Yfw&expected_price_source=share&expected_price_currency=usd&expected_price=822",
+   "precio": 822,
+   "t": 1798466436
+  },
+  "vuelo|curazao|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE2502CUR05031?t=CM18035463001803579420000612EZEPTYCUR18042745801804375380001620CURPTYEZE_265e850f123c03cc6399bb37c876a35d_60219&search_date=28122026&expected_price_uuid=01a2ba3a-9024-8040-655f-7ae2417be144&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jQRrVwjbCmM-iXwfCXkkmg&expected_price_source=share&expected_price_currency=usd&expected_price=734",
+   "precio": 734,
+   "t": 1798466436
+  },
+  "vuelo|florianopolis|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE0303FLN16031?t=JA18041006401804107900000121EZEFLN18052341001805242320000137FLNEZE_477a6c7d4c5bbf7bd5fa94cc3f3f8189_17806&search_date=27122026&expected_price_uuid=01a2b9be-b577-8040-239e-2d70cf8ee57d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=idQFflWWSMpaLwWzq5YW_g&expected_price_source=share&expected_price_currency=usd&expected_price=217",
+   "precio": 217,
+   "t": 1798466436
+  },
+  "vuelo|florianopolis|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR0803FLN17031?t=JA18045196801804529100000157CORFLN18053097001805320380000178FLNCOR_14e07fb107e4303b8f7cefc99b41d3ec_27464&search_date=21122026&expected_price_uuid=01a29992-10b3-8040-21a5-1c8f01077320&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8dbIPrmj1a0ROhyVGChF_w&expected_price_source=share&expected_price_currency=usd&expected_price=332",
+   "precio": 332,
+   "t": 1798466436
+  },
+  "vuelo|fortaleza|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE0203FOR18031?t=G318040142401804093200001316EZEFLNGRUFOR18054057001805563500002630FORJDOGRUAEP_c48eb612df058864a4cab62bca745ee7_44231&search_date=22122026&expected_price_uuid=01a29f45-c511-8040-aca2-3671168d60d1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rI9xB2sfOFvwyRIfrgWLqQ&expected_price_source=share&expected_price_currency=usd&expected_price=535",
+   "precio": 535,
+   "t": 1798466436
+  },
+  "vuelo|maceio|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE1304MCZ21041?t=JA18075963001807614000000295EZEMCZ18083094001808328840000324MCZEZE_f7565f1608ff216fa333985dd9c9fff6_28326&search_date=22122026&expected_price_uuid=01a29d0f-8e4a-8040-6e25-42f0c7ffac7e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uY_MdjfXdsCJJNv-ldGD6A&expected_price_source=share&expected_price_currency=usd&expected_price=342",
+   "precio": 342,
+   "t": 1798466436
+  },
+  "vuelo|maceio|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR0501MCZ12011?t=LA17991519001799189700000630CORGRUMCZ17997252001799753700000475MCZGRUCOR_ca4961a9a9873459aa9e5f731eccca35_58244&search_date=23122026&expected_price_uuid=01a2a3b7-5a9b-8040-62bf-070f3755c5e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YJDZtYP18fmfK2hXvkxJCQ&expected_price_source=share&expected_price_currency=usd&expected_price=703",
+   "precio": 703,
+   "t": 1798466436
+  },
   "vuelo|madrid|Buenos Aires": {
-   "link": "https://promociones-aereas.com.ar/2026/12/madrid-desde-buenos-aires-opciones-en-verano-de-alla-avianca-rt-p.html",
-   "precio": 866,
-   "t": 1798466339
+   "link": "https://www.aviasales.com/search/BUE1705MAD07061?t=AV18105372001810620600001090AEPBOGMAD18123558001812469200002190MADBOGEZE_c53fa013d35194995583bf1dfec3d05a_68534&search_date=21122026&expected_price_uuid=01a29a13-05aa-8040-24e7-39e71a2ea127&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=F5f8f9JzN_TlJh1wvJuozg&expected_price_source=share&expected_price_currency=usd&expected_price=829",
+   "precio": 829,
+   "t": 1798466436
+  },
+  "vuelo|madrid|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR0706MAD21061?t=LA18123708001812452400001060CORSCLMAD18135837001813691100002090MADSCLCOR_dcadce2d9ccc748e58cb63f31d991d3a_80527&search_date=27122026&expected_price_uuid=01a2b972-1b92-8040-a65e-632b591f7089&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SmEK9XFxvshLbbsuk872_g&expected_price_source=share&expected_price_currency=usd&expected_price=981",
+   "precio": 981,
+   "t": 1798466436
+  },
+  "vuelo|miami|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE1604MIA30041?t=DM18078507001807890480000723EZEPUJMIA18091054801809163200000902MIAPUJEZE_819c8f2f89dbd65765f1e6401cebb6de_50513&search_date=23122026&expected_price_uuid=01a2a074-83a5-8031-61b6-5c6c6ff97a5b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N99-zjp-9J43oMqApWrdmw&expected_price_source=share&expected_price_currency=usd&expected_price=611",
+   "precio": 611,
+   "t": 1798466436
+  },
+  "vuelo|natal|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR0501NAT18011?t=AR17991570001799227800001180CORFLNCGHGRUNAT18002487001800309600001015NATGRUAEPCOR_c583825dcdacdbcf701bfd65ecef85c6_77294&search_date=27122026&expected_price_uuid=01a2b5ad-14c6-8040-6ab3-cd1ceef603cc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_n9MXA3IDD87WHHVPBe7hg&expected_price_source=share&expected_price_currency=usd&expected_price=945",
+   "precio": 945,
+   "t": 1798466436
+  },
+  "vuelo|porto seguro|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE2802BPS07031?t=JA18038427001803857400000245EZEBPS18043806001804396500000265BPSEZE_58fa7a5bfe5d3ff3ae5a193c5a7f8ebd_34651&search_date=22122026&expected_price_uuid=01a29e4e-9053-8040-acc4-ab9e1e865866&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UAgmlHdHssnP-GF4ufUocw&expected_price_source=share&expected_price_currency=usd&expected_price=420",
+   "precio": 420,
+   "t": 1798466436
+  },
+  "vuelo|punta cana|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE2604PUJ06051?t=DM18087741001808799900000490EZEPUJ18095652001809597600000480PUJEZE_3342f08195c4cebae57293209ea73c2b_44281&search_date=24122026&expected_price_uuid=01a2a988-368a-8031-2afe-b114e4cee2f0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=b-YrgzaRG9baoKhkY_SJDA&expected_price_source=share&expected_price_currency=usd&expected_price=540",
+   "precio": 540,
+   "t": 1798466436
+  },
+  "vuelo|punta cana|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR0403PUJ18031?t=DM18041976001804246800000880CORAEPEZEPUJ18053928601805423520000451PUJCOR_f2359eeb92d8a294847eeefdcdbfdc66_55045&search_date=26122026&expected_price_uuid=01a2b1dc-d183-8040-2147-45edb50ad1dc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0pFx4TTedaWC_zevJanCpg&expected_price_source=share&expected_price_currency=usd&expected_price=673",
+   "precio": 673,
+   "t": 1798466436
+  },
+  "vuelo|recife|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE0704REC20041?t=JA18070727401807091100000306AEPREC18082203001808241000000345RECAEP_65b157b3c1164903ca1632c06e49cb56_28619&search_date=27122026&expected_price_uuid=01a2b80e-0ccb-8040-6721-f4e817f155fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YSucvQZXlSOFjJJUrtLJJg&expected_price_source=share&expected_price_currency=usd&expected_price=350",
+   "precio": 350,
+   "t": 1798466436
+  },
+  "vuelo|recife|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR2702REC13031?t=JA18037543201803800700000773CORGIGREC18049131001805011260001636RECBSBGRUAEPCOR_460bbc431537e0d481a0c9d67e455f5e_46943&search_date=27122026&expected_price_uuid=01a2b9ef-b1da-8040-6add-d924b2843944&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QXBKJCL7GgbUXD19G2elOw&expected_price_source=share&expected_price_currency=usd&expected_price=572",
+   "precio": 572,
+   "t": 1798466436
+  },
+  "vuelo|rio|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE0804RIO16041?t=JA18071578201807168200000173EZEGIG18078627001807875000000205GIGAEP_d1053a0132390c8419ec7f6d9566554f_20714&search_date=28122026&expected_price_uuid=01a2bb79-7d93-8040-a2c3-9b5ffda608c4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MH8jQpXs01USiNzvm7FBog&expected_price_source=share&expected_price_currency=usd&expected_price=252",
+   "precio": 252,
+   "t": 1798466436
+  },
+  "vuelo|rio|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR0501RIO12011?t=AR17991846001799286300001695CORAEPGIG17997213001799746500000420GIGAEPCOR_299e196143fe19e6fb1d1715a54589a3_52061&search_date=23122026&expected_price_uuid=01a2a3b6-37b2-8040-2dce-6f80a972f942&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dhmr11kpDUCdwwmkHO0NpA&expected_price_source=share&expected_price_currency=usd&expected_price=628",
+   "precio": 628,
+   "t": 1798466436
+  },
+  "vuelo|salvador|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE1003SSA18031?t=AR18047058001804721400000260AEPSSA18053679001805403600000595SSAGIGAEP_22992f271d191a0265f60e1a1aa78fb7_35671&search_date=25122026&expected_price_uuid=01a2adc1-9466-8040-259b-23a4d735af8b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CCMxZaHTuEMU3CNh_NNQKQ&expected_price_source=share&expected_price_currency=usd&expected_price=435",
+   "precio": 435,
+   "t": 1798466436
+  },
+  "vuelo|salvador|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR0601SSA13011?t=LA17992434001799279400000600CORFLNCGHSSA17998101001799838600000475SSAGRUCOR_007283a928654321679a2abc8b9a0802_60173&search_date=23122026&expected_price_uuid=01a2a3b9-1f2c-8040-226f-fb7a0e30f2d0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sSECsAzHKbEe5YuSlzHNRg&expected_price_source=share&expected_price_currency=usd&expected_price=726",
+   "precio": 726,
+   "t": 1798466436
+  },
+  "vuelo|san andres|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE0202ADZ11021?t=AV18015870001801666800001450EZEBOGADZ18023661001802410800000625ADZBOGAEP_ed64e3f40b7b189f55c19bd07e8a7e36_64640&search_date=22122026&expected_price_uuid=01a29c1b-843c-8040-69ee-dd7ee270330f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZYKrd1cWK8J6u-15c3aNTg&expected_price_source=share&expected_price_currency=usd&expected_price=781",
+   "precio": 781,
+   "t": 1798466436
   }
  },
  "vistas": {
@@ -169,6 +435,30 @@
   "pag:https://www.ativiajes.com/paquetes/230/paquete-a-buzios-volando-desde-cordoba:2026-12-28:394": 1798465541,
   "pag:https://www.ativiajes.com/paquetes/238/paquete-a-punta-cana-volando-desde-cordoba:2026-12-28:739": 1798465541,
   "pag:https://www.ativiajes.com/paquetes/240/paquete-a-porto-de-galinhas-volando-desde-cordoba:2026-12-28:572": 1798465541,
-  "pag:https://www.ativiajes.com/paquetes/243/circuito-rio-de-janeiro-y-buzios-volando-desde-cordoba:2026-12-28:404": 1798465541
+  "pag:https://www.ativiajes.com/paquetes/243/circuito-rio-de-janeiro-y-buzios-volando-desde-cordoba:2026-12-28:404": 1798465541,
+  "tp:BUE:ADZ:2027-02-02:2027-02-11:781": 1798466436,
+  "tp:BUE:AUA:2027-04-13:2027-04-27:587": 1798466436,
+  "tp:BUE:BPS:2027-02-28:2027-03-07:420": 1798466436,
+  "tp:BUE:CUN:2027-04-27:2027-05-04:625": 1798466436,
+  "tp:BUE:CUR:2027-02-25:2027-03-05:734": 1798466436,
+  "tp:BUE:FLN:2027-03-03:2027-03-16:217": 1798466436,
+  "tp:BUE:FOR:2027-03-02:2027-03-18:535": 1798466436,
+  "tp:BUE:MAD:2027-05-17:2027-06-07:829": 1798466436,
+  "tp:BUE:MCZ:2027-04-13:2027-04-21:342": 1798466436,
+  "tp:BUE:MIA:2027-04-16:2027-04-30:611": 1798466436,
+  "tp:BUE:PUJ:2027-04-26:2027-05-06:540": 1798466436,
+  "tp:BUE:REC:2027-04-07:2027-04-20:350": 1798466436,
+  "tp:BUE:RIO:2027-04-08:2027-04-16:252": 1798466436,
+  "tp:BUE:SSA:2027-03-10:2027-03-18:435": 1798466436,
+  "tp:COR:AUA:2027-05-20:2027-05-27:635": 1798466436,
+  "tp:COR:CUN:2027-01-05:2027-01-12:822": 1798466436,
+  "tp:COR:FLN:2027-03-08:2027-03-17:332": 1798466436,
+  "tp:COR:MAD:2027-06-07:2027-06-21:981": 1798466436,
+  "tp:COR:MCZ:2027-01-05:2027-01-12:703": 1798466436,
+  "tp:COR:NAT:2027-01-05:2027-01-18:945": 1798466436,
+  "tp:COR:PUJ:2027-03-04:2027-03-18:673": 1798466436,
+  "tp:COR:REC:2027-02-27:2027-03-13:572": 1798466436,
+  "tp:COR:RIO:2027-01-05:2027-01-12:628": 1798466436,
+  "tp:COR:SSA:2027-01-06:2027-01-13:726": 1798466436
  }
 }
