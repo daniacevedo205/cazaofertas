@@ -1,12 +1,32 @@
 {
  "avisadas": {
+  "hotel|fortaleza|?": [
+   1798482613,
+   34
+  ],
+  "hotel|playa del carmen|?": [
+   1798482613,
+   138
+  ],
+  "paquete|arraial do cabo|Buenos Aires": [
+   1798482613,
+   380
+  ],
   "paquete|buzios|Córdoba": [
    1798465541,
    394
   ],
+  "paquete|cancun|Buenos Aires": [
+   1798482613,
+   861
+  ],
   "paquete|maragogi|Buenos Aires": [
    1798466837,
    435
+  ],
+  "paquete|natal|Buenos Aires": [
+   1798482613,
+   474
   ],
   "paquete|porto de galinhas|Buenos Aires": [
    1798466837,
@@ -19,6 +39,10 @@
   "paquete|punta cana|Córdoba": [
    1798465541,
    739
+  ],
+  "paquete|recife|Buenos Aires": [
+   1798482613,
+   511
   ],
   "paquete|rio de janeiro|Córdoba": [
    1798465541,
@@ -51,6 +75,18 @@
   "Ratamundo (Telegram)": 0
  },
  "historial": {
+  "hotel|fortaleza|?": [
+   [
+    1798482613,
+    34
+   ]
+  ],
+  "hotel|playa del carmen|?": [
+   [
+    1798482613,
+    138
+   ]
+  ],
   "paquete|arraial do cabo|Buenos Aires": [
    [
     1798463676,
@@ -59,6 +95,10 @@
    [
     1798466837,
     389
+   ],
+   [
+    1798482613,
+    380
    ]
   ],
   "paquete|aruba|Buenos Aires": [
@@ -77,6 +117,12 @@
     394
    ]
   ],
+  "paquete|cancun|Buenos Aires": [
+   [
+    1798482613,
+    861
+   ]
+  ],
   "paquete|maragogi|Buenos Aires": [
    [
     1798463676,
@@ -85,6 +131,12 @@
    [
     1798466837,
     435
+   ]
+  ],
+  "paquete|natal|Buenos Aires": [
+   [
+    1798482613,
+    474
    ]
   ],
   "paquete|porto de galinhas|Buenos Aires": [
@@ -121,9 +173,19 @@
     739
    ]
   ],
+  "paquete|recife|Buenos Aires": [
+   [
+    1798482613,
+    511
+   ]
+  ],
   "paquete|rio de janeiro|Buenos Aires": [
    [
     1798466837,
+    462
+   ],
+   [
+    1798482613,
     462
    ]
   ],
@@ -173,6 +235,10 @@
    [
     1798466436,
     587
+   ],
+   [
+    1798482613,
+    650
    ]
   ],
   "vuelo|aruba|Córdoba": [
@@ -271,6 +337,12 @@
     1068
    ]
   ],
+  "vuelo|bujara (uz)|Buenos Aires": [
+   [
+    1798482613,
+    2845
+   ]
+  ],
   "vuelo|cabo frio (br)|Buenos Aires": [
    [
     1798467244,
@@ -287,6 +359,14 @@
    [
     1798466436,
     625
+   ],
+   [
+    1798482613,
+    861
+   ],
+   [
+    1798482613,
+    627
    ]
   ],
   "vuelo|cancun|Córdoba": [
@@ -301,6 +381,12 @@
     1793
    ]
   ],
+  "vuelo|caracas (ve)|Buenos Aires": [
+   [
+    1798482613,
+    950
+   ]
+  ],
   "vuelo|casablanca (ma)|Buenos Aires": [
    [
     1798467244,
@@ -311,6 +397,10 @@
    [
     1798467244,
     2107
+   ],
+   [
+    1798482613,
+    2235
    ]
   ],
   "vuelo|chicago (us)|Buenos Aires": [
@@ -329,6 +419,10 @@
    [
     1798467244,
     696
+   ],
+   [
+    1798482613,
+    697
    ]
   ],
   "vuelo|ciudad del cabo (za)|Buenos Aires": [
@@ -341,6 +435,10 @@
    [
     1798467244,
     627
+   ],
+   [
+    1798482613,
+    579
    ]
   ],
   "vuelo|colombo (lk)|Buenos Aires": [
@@ -383,6 +481,10 @@
    [
     1798467244,
     400
+   ],
+   [
+    1798482613,
+    383
    ]
   ],
   "vuelo|denpasar bali (id)|Buenos Aires": [
@@ -425,18 +527,42 @@
    [
     1798467244,
     1290
+   ],
+   [
+    1798482613,
+    1245
+   ]
+  ],
+  "vuelo|europa|?": [
+   [
+    1798482613,
+    866
+   ]
+  ],
+  "vuelo|europa|Buenos Aires": [
+   [
+    1798482613,
+    866
    ]
   ],
   "vuelo|florianopolis|Buenos Aires": [
    [
     1798466436,
     217
+   ],
+   [
+    1798482613,
+    347
    ]
   ],
   "vuelo|florianopolis|Córdoba": [
    [
     1798466436,
     332
+   ],
+   [
+    1798482613,
+    354
    ]
   ],
   "vuelo|fortaleza|Buenos Aires": [
@@ -557,6 +683,10 @@
    [
     1798467244,
     969
+   ],
+   [
+    1798482613,
+    920
    ]
   ],
   "vuelo|la paz (bo)|Buenos Aires": [
@@ -569,6 +699,10 @@
    [
     1798467244,
     1526
+   ],
+   [
+    1798482613,
+    1434
    ]
   ],
   "vuelo|las vegas (us)|Buenos Aires": [
@@ -593,6 +727,10 @@
    [
     1798467244,
     1001
+   ],
+   [
+    1798482613,
+    1038
    ]
   ],
   "vuelo|los angeles (us)|Buenos Aires": [
@@ -769,6 +907,10 @@
    [
     1798467244,
     1551
+   ],
+   [
+    1798482613,
+    1250
    ]
   ],
   "vuelo|natal|Córdoba": [
@@ -933,6 +1075,10 @@
    [
     1798466436,
     540
+   ],
+   [
+    1798482613,
+    525
    ]
   ],
   "vuelo|punta cana|Córdoba": [
@@ -991,6 +1137,10 @@
    [
     1798466837,
     306
+   ],
+   [
+    1798482613,
+    434
    ]
   ],
   "vuelo|rio|Córdoba": [
@@ -1081,6 +1231,10 @@
    [
     1798467244,
     1632
+   ],
+   [
+    1798482613,
+    1722
    ]
   ],
   "vuelo|san salvador (sv)|Buenos Aires": [
@@ -1179,6 +1333,12 @@
     2034
    ]
   ],
+  "vuelo|taskent (uz)|Córdoba": [
+   [
+    1798482613,
+    2878
+   ]
+  ],
   "vuelo|tiflis (ge)|Buenos Aires": [
    [
     1798467244,
@@ -1195,6 +1355,10 @@
    [
     1798467244,
     1870
+   ],
+   [
+    1798482613,
+    1851
    ]
   ],
   "vuelo|toronto (ca)|Buenos Aires": [
@@ -1231,6 +1395,10 @@
    [
     1798467244,
     2624
+   ],
+   [
+    1798482613,
+    2652
    ]
   ],
   "vuelo|wellington (nz)|Buenos Aires": [
@@ -1260,19 +1428,29 @@
  },
  "resumen": 1798465541,
  "revisadas": {
-  "ATI Viajes": 1798465541,
-  "Aviasales (cualquier destino)": 1798467244,
-  "Aviasales (vuelos)": 1798466436,
-  "Fly4free": 1798467244,
-  "Promociones Aéreas": 1798467244,
-  "Ratamundo": 1798467244,
-  "Ratamundo (Telegram)": 1798467244
+  "ATI Viajes": 1798482613,
+  "Aviasales (cualquier destino)": 1798482613,
+  "Aviasales (vuelos)": 1798482613,
+  "Fly4free": 1798482613,
+  "Promociones Aéreas": 1798482613,
+  "Ratamundo": 1798482613,
+  "Ratamundo (Telegram)": 1798482613
  },
  "ultimos": {
+  "hotel|fortaleza|?": {
+   "link": "https://promociones-aereas.com.ar/2026/12/hotel-en-fortaleza-estrellas-con-desayuno-hotel-diogo-ho-p.html",
+   "precio": 34,
+   "t": 1798482613
+  },
+  "hotel|playa del carmen|?": {
+   "link": "https://promociones-aereas.com.ar/2026/12/all-inclusive-en-playa-del-carmen-the-fives-beach-ho-p.html",
+   "precio": 138,
+   "t": 1798482613
+  },
   "paquete|arraial do cabo|Buenos Aires": {
-   "link": "https://t.me/Ratamundo/5641",
-   "precio": 389,
-   "t": 1798466837
+   "link": "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
+   "precio": 380,
+   "t": 1798482613
   },
   "paquete|aruba|Buenos Aires": {
    "link": "https://t.me/Ratamundo/5649",
@@ -1284,10 +1462,20 @@
    "precio": 394,
    "t": 1798465541
   },
+  "paquete|cancun|Buenos Aires": {
+   "link": "https://promociones-aereas.com.ar/2026/12/paquetazos-all-inclusive-a-cancun-y-con-vuelo-directo-desde-bs-as-aerolineas-argentinas-pa-p.html",
+   "precio": 861,
+   "t": 1798482613
+  },
   "paquete|maragogi|Buenos Aires": {
    "link": "https://t.me/Ratamundo/5650",
    "precio": 435,
    "t": 1798466837
+  },
+  "paquete|natal|Buenos Aires": {
+   "link": "https://promociones-aereas.com.ar/2026/12/viaja-a-natal-paquetes-vuelos-directos-y-hotel-en-ponta-negra-desde-buenos-aires-gol-jetsmart-pa-p.html",
+   "precio": 474,
+   "t": 1798482613
   },
   "paquete|porto de galinhas|Buenos Aires": {
    "link": "https://t.me/Ratamundo/5648",
@@ -1304,10 +1492,15 @@
    "precio": 739,
    "t": 1798465541
   },
+  "paquete|recife|Buenos Aires": {
+   "link": "https://promociones-aereas.com.ar/2026/12/paquetes-a-tamandare-vuelos-directos-y-alojamiento-desde-buenos-aires-jetsmart-pa-p.html",
+   "precio": 511,
+   "t": 1798482613
+  },
   "paquete|rio de janeiro|Buenos Aires": {
-   "link": "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-rio-de-janeiro-vuelos-directos-y-hotel-con-desayuno-en-buena-ubicacion-desde-buenos-aires-gol-jetsmart-pa-p.html",
+   "link": "https://t.me/Ratamundo/5655",
    "precio": 462,
-   "t": 1798466837
+   "t": 1798482613
   },
   "paquete|rio de janeiro|Córdoba": {
    "link": "https://www.ativiajes.com/paquetes/243/circuito-rio-de-janeiro-y-buzios-volando-desde-cordoba",
@@ -1429,6 +1622,11 @@
    "precio": 1068,
    "t": 1798467244
   },
+  "vuelo|bujara (uz)|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE0801BHK14011?t=UX17993916001799555700002255AEPSCLMADSAWBHK17999052001800003000002110BHKSAWCRLBRUMADEZE_35b04bc1822905d9449765c51076803c_234710&search_date=28122026&expected_price_uuid=01a2bd18-c159-8031-6abc-d13368e4739f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tBL5Dz-CmIXtOvJ3qkAjpQ&expected_price_source=share&expected_price_currency=usd&expected_price=2845",
+   "precio": 2845,
+   "t": 1798482613
+  },
   "vuelo|cabo frio (br)|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE0703CFB14031?t=LA18044241001804446000000365AEPGRUCFB18050535001805126400001215CFBGRUEZE_150331b04359e6d5d14ddf416d285d68_38299&search_date=26122026&expected_price_uuid=01a2b42f-976f-8040-6b1d-2a958d28855c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Q3SiHdZD68bNsuuUP1VimA&expected_price_source=share&expected_price_currency=usd&expected_price=468",
    "precio": 468,
@@ -1453,6 +1651,11 @@
    "link": "https://www.aviasales.com/search/BUE0804CAN22041?t=TK18071676001807426800003660AEPBOGMADISTCAN18083826001808526300003055CANISTMADBOGEZE_97dd4dc3926a1ede6a19723969de24d0_146998&search_date=28122026&expected_price_uuid=01a2ba62-8d9c-8040-2507-4778d60bd637&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QvQu8Wey2aowdwdzT7AaFQ&expected_price_source=share&expected_price_currency=usd&expected_price=1793",
    "precio": 1793,
    "t": 1798467244
+  },
+  "vuelo|caracas (ve)|Buenos Aires": {
+   "link": "https://www.aviasales.com/search/BUE1111CCS30111?t=AV18259518001825986900000645EZEBOGCCS18275472001827589200000640CCSBOGEZE_35e2811a96395843f92a0000bda508ee_77689&search_date=27122026&expected_price_uuid=01a2b81e-6616-8040-2d51-d04915c65ac9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RblplXR2MYVy1uZp71Bl8w&expected_price_source=share&expected_price_currency=usd&expected_price=950",
+   "precio": 950,
+   "t": 1798482613
   },
   "vuelo|casablanca (ma)|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE0105CMN15051?t=IB18091674001809358200003000AEPGIGVCPLISCMN18103974001810546200002660CMNLISMADSCLAEP_1a82ab40f42ed8a9f73480b2db61c774_116573&search_date=25122026&expected_price_uuid=01a2af0c-46ff-8030-ab98-e74afa15534f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CBwpwyHQ3hmajrRCcEYIdA&expected_price_source=share&expected_price_currency=usd&expected_price=1422",
@@ -1485,9 +1688,9 @@
    "t": 1798467244
   },
   "vuelo|cochabamba (bo)|Buenos Aires": {
-   "link": "https://www.aviasales.com/search/BUE0502CBB15021?t=OB18017958001801817400000420EZEVVICBB18026748001802699700000355CBBVVIEZE_a70d1ff27caf71fbe6449dc92185dc7e_51415&search_date=24122026&expected_price_uuid=01a2a9b2-2560-8040-6619-6750aaed53f5&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=q4D6qPbyqs3Ylj6eIkcRbg&expected_price_source=share&expected_price_currency=usd&expected_price=627",
-   "precio": 627,
-   "t": 1798467244
+   "link": "https://www.aviasales.com/search/BUE0502CBB15021?t=OB18017958001801817400000420EZEVVICBB18027084001802786100001235CBBVVIEZE_05c8817e3452afe54d0866d882d50902_47479&search_date=28122026&expected_price_uuid=01a2bd9e-6dc3-8040-622f-499ad6e6a0d4&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=88kd4cUCmOUawuMD2LqidQ&expected_price_source=share&expected_price_currency=usd&expected_price=579",
+   "precio": 579,
+   "t": 1798482613
   },
   "vuelo|colombo (lk)|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE0903CMB23031?t=LA18045843001804753200002305AEPSCLMADDXBCMB18057696001805923800003080CMBDXBMADSCLAEP_e3f1b2bb718ced5c3b22d9c07a58bb31_149315&search_date=28122026&expected_price_uuid=01a2bc61-46ed-8040-a435-2d3f339bc241&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=44Yo0iLfzfydu_iC4oyo7A&expected_price_source=share&expected_price_currency=usd&expected_price=1815",
@@ -1520,9 +1723,9 @@
    "t": 1798467244
   },
   "vuelo|cusco (pe)|Buenos Aires": {
-   "link": "https://www.aviasales.com/search/BUE0106CUZ04061?t=LA18118803001811918100000750AEPLIMCUZ18121086001812148200000540CUZSCLAEP_ad505ec625ac2782c2d77789177d6d9a_33278&search_date=21122026&expected_price_uuid=01a298cf-cc5f-8030-ef23-6401dc3ead5e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=urjLbaL_gJb3zwVWDx3T3g&expected_price_source=share&expected_price_currency=usd&expected_price=400",
-   "precio": 400,
-   "t": 1798467244
+   "link": "https://www.aviasales.com/search/BUE0106CUZ04061?t=H218118404001811861400000470AEPLIMCUZ18121293001812180600000735CUZLIMAEP_6760255b7696fb5c0808ac73f1f8c1be_31598&search_date=28122026&expected_price_uuid=01a2bd38-24d9-8040-acc4-66c731728348&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=o0bqeW8Hu17MyW_-vUYtWA&expected_price_source=share&expected_price_currency=usd&expected_price=383",
+   "precio": 383,
+   "t": 1798482613
   },
   "vuelo|denpasar bali (id)|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE0504DPS19041?t=MU18069255001807142100002950EZEMADPVGDPS18080961001808293500003950DPSPVGMADEZE_86e71082890de1806ccf55ae8eedb838_165485&search_date=26122026&expected_price_uuid=01a2b38a-96ff-8040-63ad-58e373d50cbf&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xVmDmxRx0oejs7AiRdT26w&expected_price_source=share&expected_price_currency=usd&expected_price=2023",
@@ -1555,9 +1758,19 @@
    "t": 1798467244
   },
   "vuelo|estambul (tr)|Buenos Aires": {
-   "link": "https://www.aviasales.com/search/BUE2903IST26041?t=CA18062859001806414900001790EZEGRUMADIST18087537001808827200001585ISTMADGRUAEP_245c235f44651cafc9108ad7ab1d2610_105534&search_date=26122026&expected_price_uuid=01a2b418-ec97-8040-6f67-739915be3d83&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kZKtvEk9vnNglrjCamQ8TA&expected_price_source=share&expected_price_currency=usd&expected_price=1290",
-   "precio": 1290,
-   "t": 1798467244
+   "link": "https://www.aviasales.com/search/BUE0803IST22031?t=IB18045018001804619400001600AEPGIGLISLGWSAW18057276001805823000001950SAWBERBCNEZE_b9bcc72b74d7e9f6f707607f22c0fbdd_102091&search_date=28122026&expected_price_uuid=01a2bdaa-e769-8040-27bb-907657b866e8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1PQgSAs70JcFtbzBNhfH6g&expected_price_source=share&expected_price_currency=usd&expected_price=1245",
+   "precio": 1245,
+   "t": 1798482613
+  },
+  "vuelo|europa|?": {
+   "link": "https://t.me/Ratamundo/5657",
+   "precio": 866,
+   "t": 1798482613
+  },
+  "vuelo|europa|Buenos Aires": {
+   "link": "https://promociones-aereas.com.ar/2026/12/estos-son-los-mejores-vuelos-a-europa-para-junio-julio-y-agosto-rt-p.html",
+   "precio": 866,
+   "t": 1798482613
   },
   "vuelo|florianopolis|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE0303FLN16031?t=JA18041006401804107900000121EZEFLN18052341001805242320000137FLNEZE_477a6c7d4c5bbf7bd5fa94cc3f3f8189_17806&search_date=27122026&expected_price_uuid=01a2b9be-b577-8040-239e-2d70cf8ee57d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=idQFflWWSMpaLwWzq5YW_g&expected_price_source=share&expected_price_currency=usd&expected_price=217",
@@ -1665,9 +1878,9 @@
    "t": 1798467244
   },
   "vuelo|la habana (cu)|Buenos Aires": {
-   "link": "https://www.aviasales.com/search/BUE2202HAV07031?t=CM18032676001803302160000696EZEPTYHAV18044152201804461780000656HAVPTYEZE_6b1ae9e86dc246047b0ef140d8ae2674_79525&search_date=27122026&expected_price_uuid=01a2b990-65a1-8030-a55f-8c3e50245328&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=WrtxNnmIzsJusp_2WPQoZw&expected_price_source=share&expected_price_currency=usd&expected_price=969",
-   "precio": 969,
-   "t": 1798467244
+   "link": "https://www.aviasales.com/search/BUE2202HAV07031?t=CM18032676001803302160000696EZEPTYHAV18044152201804461780000656HAVPTYEZE_6b1ae9e86dc246047b0ef140d8ae2674_75899&search_date=28122026&expected_price_uuid=01a2bd32-53d6-8040-28a4-14b0f42aaf41&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WrtxNnmIzsJusp_2WPQoZw&expected_price_source=share&expected_price_currency=usd&expected_price=920",
+   "precio": 920,
+   "t": 1798482613
   },
   "vuelo|la paz (bo)|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE1203LPB19031?t=OB18048633001804892700000550EZEVVICBBLPB18055002001805550900000785LPBCBBVVIEZE_26bd038bddf358afc0e20f4ba04d1d3a_38857&search_date=22122026&expected_price_uuid=01a29d66-c158-8031-262a-6d4bd877dc80&static_fare_key=TY%7CP1%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=a5DVPNK6VHZQVxzpkezJgA&expected_price_source=share&expected_price_currency=usd&expected_price=471",
@@ -1675,9 +1888,9 @@
    "t": 1798467244
   },
   "vuelo|larnaca (cy)|Buenos Aires": {
-   "link": "https://www.aviasales.com/search/BUE2403LCA28031?t=LA18058890001806029100002035AEPSCLBOGMADBEGLCA18062319001806334200002065LCAMXPMADSCLAEP_375c0a50c86303add0b9dcd80dd9393b_126687&search_date=21122026&expected_price_uuid=01a29964-5088-8040-2053-b9d0bd7cbbd3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Zh7Aj6AbKZSpekvoptWSNg&expected_price_source=share&expected_price_currency=usd&expected_price=1526",
-   "precio": 1526,
-   "t": 1798467244
+   "link": "https://www.aviasales.com/search/BUE2403LCA28031?t=LA18059093401806024900001626EZEFLNLISMADLCA18062733001806369300001960LCASOFBGYMXPGRUEZE_1a2a276b26e88175913c8801bdab4c19_117589&search_date=28122026&expected_price_uuid=01a2bda5-00ab-8040-26ef-bf449614551c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fEVRLDDBiVDE7RQoB0b-aw&expected_price_source=share&expected_price_currency=usd&expected_price=1434",
+   "precio": 1434,
+   "t": 1798482613
   },
   "vuelo|las vegas (us)|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE2901LAS15021?t=H218012132001801338000002380AEPLIMMIADFWLAS18027091201802847300002003LASGDLBOGSCLEZE_9c3921af2a669f25fbf7205b1f04bee3_81838&search_date=25122026&expected_price_uuid=01a2ad53-3d0b-8040-68f9-bedb26b546b3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KtjE1GvdHkCC5tPWJiXRpg&expected_price_source=share&expected_price_currency=usd&expected_price=998",
@@ -1820,9 +2033,9 @@
    "t": 1798467244
   },
   "vuelo|nasau (bs)|Buenos Aires": {
-   "link": "https://www.aviasales.com/search/BUE0601NAS12011?t=H217992692001799404200002370AEPSCLGYEFLLNAS17997750001799911800002160NASMIALIMAEP_cb1a0a4f7ba1f19097542771c2c35b24_128476&search_date=24122026&expected_price_uuid=01a2a567-4b85-8040-2048-8fb873274df5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=R-38o6eYg9FI0LkoMJTcEA&expected_price_source=share&expected_price_currency=usd&expected_price=1551",
-   "precio": 1551,
-   "t": 1798467244
+   "link": "https://www.aviasales.com/search/BUE1502NAS27021?t=LA18027201001802862000002485EZESCLMIANAS18037224001803874800002420NASMIAMEXLIMAEP_62bbc39c8322c0bd50012dc81eaf5a70_102512&search_date=28122026&expected_price_uuid=01a2bdc4-8325-8040-ad0f-6963f4900da7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2KMvw2mM1BkBFrG2OlJ-0w&expected_price_source=share&expected_price_currency=usd&expected_price=1250",
+   "precio": 1250,
+   "t": 1798482613
   },
   "vuelo|natal|Córdoba": {
    "link": "https://www.aviasales.com/search/COR0501NAT18011?t=AR17991570001799227800001180CORFLNCGHGRUNAT18002487001800309600001015NATGRUAEPCOR_c583825dcdacdbcf701bfd65ecef85c6_77294&search_date=27122026&expected_price_uuid=01a2b5ad-14c6-8040-6ab3-cd1ceef603cc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_n9MXA3IDD87WHHVPBe7hg&expected_price_source=share&expected_price_currency=usd&expected_price=945",
@@ -1950,9 +2163,9 @@
    "t": 1798467244
   },
   "vuelo|punta cana|Buenos Aires": {
-   "link": "https://www.aviasales.com/search/BUE2604PUJ06051?t=DM18087741001808799900000490EZEPUJ18095652001809597600000480PUJEZE_3342f08195c4cebae57293209ea73c2b_44281&search_date=24122026&expected_price_uuid=01a2a988-368a-8031-2afe-b114e4cee2f0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=b-YrgzaRG9baoKhkY_SJDA&expected_price_source=share&expected_price_currency=usd&expected_price=540",
-   "precio": 540,
-   "t": 1798466436
+   "link": "https://www.aviasales.com/search/BUE2604PUJ06051?t=DM18087741001808799900000490EZEPUJ18095652001809597600000480PUJEZE_3342f08195c4cebae57293209ea73c2b_43312&search_date=28122026&expected_price_uuid=01a2bd38-5947-8031-2ca5-f7120ff66df9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=b-YrgzaRG9baoKhkY_SJDA&expected_price_source=share&expected_price_currency=usd&expected_price=525",
+   "precio": 525,
+   "t": 1798482613
   },
   "vuelo|punta cana|Córdoba": {
    "link": "https://www.aviasales.com/search/COR0403PUJ18031?t=DM18041976001804246800000880CORAEPEZEPUJ18053928601805423520000451PUJCOR_f2359eeb92d8a294847eeefdcdbfdc66_55045&search_date=26122026&expected_price_uuid=01a2b1dc-d183-8040-2147-45edb50ad1dc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0pFx4TTedaWC_zevJanCpg&expected_price_source=share&expected_price_currency=usd&expected_price=673",
@@ -2154,6 +2367,11 @@
    "precio": 2034,
    "t": 1798467244
   },
+  "vuelo|taskent (uz)|Córdoba": {
+   "link": "https://www.aviasales.com/search/COR0401TAS08011?t=UX17990316001799298600003970CORGRUMADSAWESBTAS17993889001799484000002065TASESBCDGORYMADCOR_4ea259b417f5736531d9c573128f20c3_237395&search_date=28122026&expected_price_uuid=01a2bd1f-3b8b-8040-26c4-244e6ac55606&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PyYK3BZVu2IGDHa2I00e2g&expected_price_source=share&expected_price_currency=usd&expected_price=2878",
+   "precio": 2878,
+   "t": 1798482613
+  },
   "vuelo|tiflis (ge)|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE1102TBS21021?t=LA18023700001802497200001700AEPGRUMADISTTBS18031848001803304800002420TBSISTMADGRUAEP_d075eaff957200d2bd2369c005ebf3db_120147&search_date=25122026&expected_price_uuid=01a2ae96-e963-8030-aac4-5ae09aabe1f6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=id3_FIc1JJIIjlh5WPIK7A&expected_price_source=share&expected_price_currency=usd&expected_price=1465",
    "precio": 1465,
@@ -2165,9 +2383,9 @@
    "t": 1798467244
   },
   "vuelo|tokio (jp)|Buenos Aires": {
-   "link": "https://www.aviasales.com/search/BUE1505TYO31051?t=ZG18103962001810563000002060AEPSCLLAXNRT18117741001811838600001795NRTLAXLIMAEP_f5ce6eb2fd48782d1677d139a45efa13_152917&search_date=27122026&expected_price_uuid=01a2b89f-fa40-8040-af94-416bd60cddcc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IWFkB7ocgxnXTtGKE4Mzgw&expected_price_source=share&expected_price_currency=usd&expected_price=1870",
-   "precio": 1870,
-   "t": 1798467244
+   "link": "https://www.aviasales.com/search/BUE1902TYO05031?t=ZG18030120001803219900002745AEPLIMLAXNRT18042579001804344000002155NRTLAXSCLAEP_c68e56c9aec5e561e9d2c4e0e69a8c54_152673&search_date=28122026&expected_price_uuid=01a2bd37-b8d9-8031-29f4-b8367c3dcca6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2T0jOofJMAbYyLmNaLWGzA&expected_price_source=share&expected_price_currency=usd&expected_price=1851",
+   "precio": 1851,
+   "t": 1798482613
   },
   "vuelo|toronto (ca)|Buenos Aires": {
    "link": "https://www.aviasales.com/search/BUE0804YTO28041?t=AV18071676001807227000001050AEPBOGYYZ18089025001808977200001185YYZBOGAEP_76260bf961a58a4461121863183b84d0_56914&search_date=22122026&expected_price_uuid=01a29e17-b9c0-8040-a006-e0a72b257911&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8nMo2gFAGM4PUlGOpZzPXg&expected_price_source=share&expected_price_currency=usd&expected_price=690",
@@ -2238,8 +2456,23 @@
   "https://promociones-aereas.com.ar/?p=370200": 1798463676,
   "https://promociones-aereas.com.ar/?p=370208": 1798466837,
   "https://promociones-aereas.com.ar/?p=370210": 1798466339,
+  "https://promociones-aereas.com.ar/?p=370215": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370221": 1798482613,
   "https://promociones-aereas.com.ar/?p=370225": 1798464662,
+  "https://promociones-aereas.com.ar/?p=370230": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370238": 1798482613,
   "https://promociones-aereas.com.ar/?p=370239": 1798464921,
+  "https://promociones-aereas.com.ar/?p=370244": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370261": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370265": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370266": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370279": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370287": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370289": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370291": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370312": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370314": 1798482613,
+  "https://promociones-aereas.com.ar/?p=370333": 1798482613,
   "https://ratamundo.com/?p=67748": 1798466837,
   "https://ratamundo.com/?p=67759": 1798466837,
   "https://www.fly4free.com/?p=787814": 1798463676,
@@ -2261,6 +2494,10 @@
   "tg:Ratamundo/5651": 1798466837,
   "tg:Ratamundo/5652": 1798466837,
   "tg:Ratamundo/5653": 1798466837,
+  "tg:Ratamundo/5654": 1798482613,
+  "tg:Ratamundo/5655": 1798482613,
+  "tg:Ratamundo/5656": 1798482613,
+  "tg:Ratamundo/5657": 1798482613,
   "tp:BUE:ADZ:2027-02-02:2027-02-11:781": 1798466436,
   "tp:BUE:AER:2027-04-13:2027-05-11:1660": 1798467244,
   "tp:BUE:AGP:2027-03-15:2027-04-10:1153": 1798467244,
@@ -2273,6 +2510,7 @@
   "tp:BUE:AYT:2027-03-03:2027-03-12:1423": 1798467244,
   "tp:BUE:BEG:2027-04-20:2027-04-27:1319": 1798467244,
   "tp:BUE:BER:2027-03-21:2027-04-17:1106": 1798467244,
+  "tp:BUE:BHK:2027-01-08:2027-01-14:2845": 1798482613,
   "tp:BUE:BJS:2027-01-25:2027-01-31:1812": 1798467244,
   "tp:BUE:BJV:2027-04-01:2027-04-04:1659": 1798467244,
   "tp:BUE:BKK:2027-10-05:2027-10-26:1843": 1798467244,
@@ -2285,8 +2523,11 @@
   "tp:BUE:BUS:2027-02-20:2027-03-20:1652": 1798467244,
   "tp:BUE:CAI:2027-03-15:2027-03-21:1622": 1798467244,
   "tp:BUE:CAN:2027-04-08:2027-04-22:1793": 1798467244,
+  "tp:BUE:CBB:2027-02-05:2027-02-15:579": 1798482613,
   "tp:BUE:CBB:2027-02-05:2027-02-15:627": 1798467244,
   "tp:BUE:CCP:2027-05-10:2027-05-18:222": 1798467244,
+  "tp:BUE:CCS:2027-11-11:2027-11-30:950": 1798482613,
+  "tp:BUE:CEK:2027-01-23:2027-02-01:2235": 1798482613,
   "tp:BUE:CEK:2027-05-01:2027-05-04:2107": 1798467244,
   "tp:BUE:CFB:2027-03-07:2027-03-14:468": 1798467244,
   "tp:BUE:CHI:2027-10-05:2027-10-11:923": 1798467244,
@@ -2295,7 +2536,9 @@
   "tp:BUE:CPH:2027-03-01:2027-03-31:1106": 1798467244,
   "tp:BUE:CPT:2027-04-01:2027-04-11:1103": 1798467244,
   "tp:BUE:CUN:2027-04-27:2027-05-04:625": 1798466436,
+  "tp:BUE:CUN:2027-04-27:2027-05-04:627": 1798482613,
   "tp:BUE:CUR:2027-02-25:2027-03-05:734": 1798466436,
+  "tp:BUE:CUZ:2027-06-01:2027-06-04:383": 1798482613,
   "tp:BUE:CUZ:2027-06-01:2027-06-04:400": 1798467244,
   "tp:BUE:CWB:2027-03-26:2027-04-11:372": 1798467244,
   "tp:BUE:DEL:2027-01-24:2027-01-31:2106": 1798467244,
@@ -2314,11 +2557,13 @@
   "tp:BUE:GVA:2027-09-09:2027-09-23:1448": 1798467244,
   "tp:BUE:GZP:2027-10-17:2027-10-20:1803": 1798467244,
   "tp:BUE:HAN:2027-08-01:2027-08-20:2203": 1798467244,
+  "tp:BUE:HAV:2027-02-22:2027-03-07:920": 1798482613,
   "tp:BUE:HAV:2027-02-22:2027-03-07:969": 1798467244,
   "tp:BUE:HKT:2027-02-12:2027-02-26:1990": 1798467244,
   "tp:BUE:HNL:2027-03-01:2027-03-05:1290": 1798467244,
   "tp:BUE:HOU:2027-10-20:2027-11-09:999": 1798467244,
   "tp:BUE:IGU:2027-03-13:2027-03-27:534": 1798467244,
+  "tp:BUE:IST:2027-03-08:2027-03-22:1245": 1798482613,
   "tp:BUE:IST:2027-03-29:2027-04-26:1290": 1798467244,
   "tp:BUE:JAF:2027-01-17:2027-01-31:2826": 1798467244,
   "tp:BUE:JJD:2027-02-28:2027-03-10:631": 1798467244,
@@ -2330,11 +2575,14 @@
   "tp:BUE:KZN:2027-05-10:2027-06-07:1948": 1798467244,
   "tp:BUE:LAS:2027-01-29:2027-02-15:998": 1798467244,
   "tp:BUE:LAX:2026-12-28:2027-01-10:782": 1798467244,
+  "tp:BUE:LCA:2027-03-24:2027-03-28:1434": 1798482613,
   "tp:BUE:LCA:2027-03-24:2027-03-28:1526": 1798467244,
   "tp:BUE:LED:2027-01-28:2027-02-24:1632": 1798467244,
+  "tp:BUE:LED:2027-04-26:2027-05-24:1722": 1798482613,
   "tp:BUE:LIM:2027-05-06:2027-06-03:277": 1798467244,
   "tp:BUE:LIS:2027-02-17:2027-03-15:901": 1798467244,
   "tp:BUE:LON:2027-02-26:2027-03-06:1001": 1798467244,
+  "tp:BUE:LON:2027-02-26:2027-03-06:1038": 1798482613,
   "tp:BUE:LPB:2027-03-12:2027-03-19:471": 1798467244,
   "tp:BUE:MAD:2027-05-17:2027-06-07:829": 1798466436,
   "tp:BUE:MAO:2027-01-26:2027-01-30:665": 1798467244,
@@ -2356,6 +2604,7 @@
   "tp:BUE:MUC:2027-05-01:2027-05-08:1407": 1798467244,
   "tp:BUE:MVD:2027-08-01:2027-08-04:191": 1798467244,
   "tp:BUE:NAS:2027-01-06:2027-01-12:1551": 1798467244,
+  "tp:BUE:NAS:2027-02-15:2027-02-27:1250": 1798482613,
   "tp:BUE:NYC:2027-03-16:2027-03-30:776": 1798467244,
   "tp:BUE:OAK:2027-01-03:2027-01-24:2475": 1798467244,
   "tp:BUE:ODB:2027-02-04:2027-02-09:1692": 1798467244,
@@ -2374,6 +2623,8 @@
   "tp:BUE:PNT:2027-03-12:2027-03-26:460": 1798467244,
   "tp:BUE:POS:2027-04-01:2027-05-01:1368": 1798467244,
   "tp:BUE:PTY:2027-03-10:2027-03-14:696": 1798467244,
+  "tp:BUE:PTY:2027-03-10:2027-03-14:697": 1798482613,
+  "tp:BUE:PUJ:2027-04-26:2027-05-06:525": 1798482613,
   "tp:BUE:PUJ:2027-04-26:2027-05-06:540": 1798466436,
   "tp:BUE:RAI:2027-01-18:2027-01-31:2110": 1798467244,
   "tp:BUE:RAK:2027-03-09:2027-04-02:1198": 1798467244,
@@ -2409,11 +2660,13 @@
   "tp:BUE:TJM:2027-02-01:2027-02-04:2324": 1798467244,
   "tp:BUE:TPE:2027-03-17:2027-03-24:1971": 1798467244,
   "tp:BUE:TQO:2027-02-06:2027-02-14:1104": 1798467244,
+  "tp:BUE:TYO:2027-02-19:2027-03-05:1851": 1798482613,
   "tp:BUE:TYO:2027-05-15:2027-05-31:1870": 1798467244,
   "tp:BUE:UFA:2027-07-06:2027-08-03:2309": 1798467244,
   "tp:BUE:UIO:2027-05-10:2027-05-23:592": 1798467244,
   "tp:BUE:VCE:2027-03-18:2027-04-11:1129": 1798467244,
   "tp:BUE:VNO:2027-02-03:2027-02-10:1247": 1798467244,
+  "tp:BUE:VVO:2027-02-05:2027-02-19:2652": 1798482613,
   "tp:BUE:VVO:2027-04-01:2027-04-04:2624": 1798467244,
   "tp:BUE:WAW:2027-07-01:2027-07-31:1347": 1798467244,
   "tp:BUE:WLG:2027-05-01:2027-05-04:2130": 1798467244,
@@ -2426,6 +2679,7 @@
   "tp:COR:AUA:2027-05-20:2027-05-27:635": 1798466436,
   "tp:COR:CFB:2027-03-03:2027-03-11:553": 1798467244,
   "tp:COR:CUN:2027-01-05:2027-01-12:822": 1798466436,
+  "tp:COR:FLN:2027-03-05:2027-03-20:354": 1798482613,
   "tp:COR:FLN:2027-03-08:2027-03-17:332": 1798466436,
   "tp:COR:MAD:2027-06-07:2027-06-21:981": 1798466436,
   "tp:COR:MCZ:2027-01-05:2027-01-12:703": 1798466436,
@@ -2439,6 +2693,7 @@
   "tp:COR:SCL:2027-01-25:2027-01-30:242": 1798467244,
   "tp:COR:SJD:2027-02-01:2027-02-27:996": 1798467244,
   "tp:COR:SJO:2027-03-15:2027-03-29:746": 1798467244,
-  "tp:COR:SSA:2027-01-06:2027-01-13:726": 1798466436
+  "tp:COR:SSA:2027-01-06:2027-01-13:726": 1798466436,
+  "tp:COR:TAS:2027-01-04:2027-01-08:2878": 1798482613
  }
 }
