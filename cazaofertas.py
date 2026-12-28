@@ -144,6 +144,24 @@ def fuente_rss(f, cfg):
     return ofertas
 
 
+AEROLINEAS = {"AR": "Aerolíneas Argentinas", "JA": "JetSMART", "WJ": "JetSMART", "FO": "Flybondi",
+              "G3": "Gol", "LA": "LATAM", "JJ": "LATAM", "AD": "Azul", "AV": "Avianca", "CM": "Copa",
+              "DM": "Arajet", "AA": "American", "UX": "Air Europa", "IB": "Iberia", "LL": "Level",
+              "H2": "Sky", "BO": "Boliviana de Aviación", "OB": "Boliviana de Aviación"}
+
+
+def detalle_vuelo(v):
+    def tramo(nombre, escalas, minutos):
+        if escalas is None:
+            return ""
+        como = "directo" if not escalas else f"{escalas} escala" + ("s" if escalas > 1 else "")
+        return f"{nombre} {como}" + (f", {minutos // 60} h {minutos % 60:02d}" if minutos else "")
+    partes = [AEROLINEAS.get(v.get("airline"), v.get("airline", "")),
+              tramo("ida", v.get("transfers"), v.get("duration_to")),
+              tramo("vuelta", v.get("return_transfers"), v.get("duration_back"))]
+    return " · ".join(p for p in partes if p)
+
+
 def fuente_travelpayouts(f, cfg):
     token = os.environ.get("TRAVELPAYOUTS_TOKEN")
     if not token:
@@ -171,8 +189,10 @@ def fuente_travelpayouts(f, cfg):
                     continue
                 ofertas.append(dict(
                     id=f"tp:{cod_origen}:{destino}:{ida}:{vuelta}:{round(v['price'])}",
-                    titulo=f"Vuelo {origen} - {lugar.title()}, {ida} al {vuelta} "
-                           f"({noches} noches, {v.get('airline', '?')})",
+                    titulo=f"Vuelo {origen} - {lugar.title()}, "
+                           f"{datetime.fromisoformat(ida):%d/%m/%Y} al "
+                           f"{datetime.fromisoformat(vuelta):%d/%m/%Y} ({noches} noches)",
+                    detalle=detalle_vuelo(v),
                     link="https://www.aviasales.com" + v.get("link", ""),
                     fuente=f["nombre"], tipo="vuelo", zona=zona, lugar=lugar,
                     precio=round(v["price"]), origen=origen))
@@ -331,6 +351,7 @@ def mensaje(o, motivo):
     emoji = "⭐ IMPERDIBLE" if motivo.startswith("imperdible") else "🚨 IRRECHAZABLE"
     return (f"{emoji}\n<b>{html.escape(o['titulo'])}</b>\n\n"
             f"💵 {precio}\n🛫 Sale de: {o['origen']}\n"
+            + (f"✈️ {html.escape(o['detalle'])}\n" if o.get("detalle") else "") +
             f"✅ {html.escape(motivo)}\n📰 {html.escape(o['fuente'])}\n\n"
             f"{html.escape(o['link'])}")
 
@@ -411,7 +432,7 @@ def pasada(cfg, ruta_estado, dry_run=False):
             if dry_run:
                 print(f"{'🔥 AVISA ' if motivo else '   pasa  '} USD {o['precio'] or '-':>5} "
                       f"{o['tipo']:<8}{o['origen']:<13}{(o['lugar'] or '?'):<20} "
-                      f"{motivo or explicacion}\n           {o['titulo'][:100]}")
+                      f"{motivo or explicacion}\n           {o['titulo'][:100]} {o.get('detalle', '')}")
                 avisos += bool(motivo)
                 continue
             if motivo:
