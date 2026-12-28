@@ -1,6 +1,24 @@
 {
- "avisadas": {},
+ "avisadas": {
+  "paquete|buzios|Córdoba": [
+   1798465541,
+   394
+  ],
+  "paquete|porto de galinhas|Córdoba": [
+   1798465541,
+   572
+  ],
+  "paquete|punta cana|Córdoba": [
+   1798465541,
+   739
+  ],
+  "paquete|rio de janeiro|Córdoba": [
+   1798465541,
+   404
+  ]
+ },
  "fallas": {
+  "ATI Viajes": 0,
   "Aviasales (vuelos)": 0,
   "Fly4free": 0,
   "Promociones Aéreas": 0
@@ -18,6 +36,12 @@
     953
    ]
   ],
+  "paquete|buzios|Córdoba": [
+   [
+    1798465541,
+    394
+   ]
+  ],
   "paquete|maragogi|Buenos Aires": [
    [
     1798463676,
@@ -30,6 +54,12 @@
     476
    ]
   ],
+  "paquete|porto de galinhas|Córdoba": [
+   [
+    1798465541,
+    572
+   ]
+  ],
   "paquete|praia da pipa|Buenos Aires": [
    [
     1798463676,
@@ -40,6 +70,18 @@
    [
     1798463676,
     1057
+   ]
+  ],
+  "paquete|punta cana|Córdoba": [
+   [
+    1798465541,
+    739
+   ]
+  ],
+  "paquete|rio de janeiro|Córdoba": [
+   [
+    1798465541,
+    404
    ]
   ],
   "vuelo|madrid|Buenos Aires": [
@@ -67,6 +109,35 @@
    ]
   ]
  },
+ "resumen": 1798465541,
+ "revisadas": {
+  "ATI Viajes": 1798465541,
+  "Aviasales (vuelos)": 1798465541,
+  "Fly4free": 1798465541,
+  "Promociones Aéreas": 1798465541
+ },
+ "ultimos": {
+  "paquete|buzios|Córdoba": {
+   "link": "https://www.ativiajes.com/paquetes/230/paquete-a-buzios-volando-desde-cordoba",
+   "precio": 394,
+   "t": 1798465541
+  },
+  "paquete|porto de galinhas|Córdoba": {
+   "link": "https://www.ativiajes.com/paquetes/240/paquete-a-porto-de-galinhas-volando-desde-cordoba",
+   "precio": 572,
+   "t": 1798465541
+  },
+  "paquete|punta cana|Córdoba": {
+   "link": "https://www.ativiajes.com/paquetes/238/paquete-a-punta-cana-volando-desde-cordoba",
+   "precio": 739,
+   "t": 1798465541
+  },
+  "paquete|rio de janeiro|Córdoba": {
+   "link": "https://www.ativiajes.com/paquetes/243/circuito-rio-de-janeiro-y-buzios-volando-desde-cordoba",
+   "precio": 404,
+   "t": 1798465541
+  }
+ },
  "vistas": {
   "https://promociones-aereas.com.ar/?p=369951": 1798463676,
   "https://promociones-aereas.com.ar/?p=369954": 1798463676,
@@ -85,6 +156,10 @@
   "https://promociones-aereas.com.ar/?p=370200": 1798463676,
   "https://promociones-aereas.com.ar/?p=370225": 1798464662,
   "https://promociones-aereas.com.ar/?p=370239": 1798464921,
-  "https://www.fly4free.com/?p=787814": 1798463676
+  "https://www.fly4free.com/?p=787814": 1798463676,
+  "pag:https://www.ativiajes.com/paquetes/230/paquete-a-buzios-volando-desde-cordoba:2026-12-28:394": 1798465541,
+  "pag:https://www.ativiajes.com/paquetes/238/paquete-a-punta-cana-volando-desde-cordoba:2026-12-28:739": 1798465541,
+  "pag:https://www.ativiajes.com/paquetes/240/paquete-a-porto-de-galinhas-volando-desde-cordoba:2026-12-28:572": 1798465541,
+  "pag:https://www.ativiajes.com/paquetes/243/circuito-rio-de-janeiro-y-buzios-volando-desde-cordoba:2026-12-28:404": 1798465541
  }
 }
